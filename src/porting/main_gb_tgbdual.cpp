@@ -12,6 +12,7 @@ extern "C" {
 #include <stdio.h>
 
 #include "bilinear.h"
+#include "gb_scale.h"
 #include "common.h"
 #include "rom_manager.h"
 #include "appid.h"
@@ -311,50 +312,26 @@ static inline void screen_blit_nn(uint16_t *buffer, int32_t dest_width, int32_t 
 
 static void screen_blit_bilinear(uint16_t *buffer, int32_t dest_width)
 {
-    static uint32_t lastFPSTime = 0;
-    static uint32_t frames = 0;
-    uint32_t currentTime = HAL_GetTick();
-    uint32_t delta = currentTime - lastFPSTime;
-
-    frames++;
-
-    if (delta >= 1000) {
-        frames = 0;
-        common_emu_state.skipped_frames = 0;
-        lastFPSTime = currentTime;
+    static int gb_scale_ok = -1;
+    if (gb_scale_ok < 0) {
+        gb_scale_ok = gb_scale_init();
+        if (!gb_scale_ok) {
+            printf("gb: gb_scale_init() failed\n");
+            abort();
+        }
     }
 
-    int w1 = GB_WIDTH;
-    int h1 = GB_HEIGHT;
-
-    int w2 = dest_width;
-    int h2 = 240;
-    int stride = 320;
-    int hpad = (320 - dest_width) / 2;
-
+    // fast scaling taken from the gba-core (gba_scale.c)
     uint16_t *dest = (uint16_t *)lcd_get_active_buffer();
-
-    image_t dst_img;
-    dst_img.w = dest_width;
-    dst_img.h = 240;
-    dst_img.bpp = 2;
-    dst_img.pixels = ((uint8_t *) dest) + hpad * 2;
-
-    if (hpad > 0) {
-        memset(dest, 0x00, hpad * 2);
+    if (dest_width == 266) {
+        gb_scale_fit(buffer, dest, 240);
+        return;
+    } else if (dest_width == 320) {
+        gb_scale_full(buffer, dest, 240);
+        return;
     }
-
-    image_t src_img;
-    src_img.w = GB_WIDTH;
-    src_img.h = GB_HEIGHT;
-    src_img.bpp = 2;
-    src_img.pixels = (uint8_t *)buffer;
-
-    float x_scale = ((float) w2) / ((float) w1);
-    float y_scale = ((float) h2) / ((float) h1);
-
-    imlib_draw_image(&dst_img, &src_img, 0, 0, stride, x_scale, y_scale, NULL, -1, 255, NULL,
-                     NULL, IMAGE_HINT_BILINEAR, NULL, NULL);
+    printf("unsupported dest_width %ld\n", dest_width);
+    abort();
 }
 
 static inline void screen_blit_v3to5(uint16_t *buffer) {
@@ -504,7 +481,6 @@ static void gb_process_blit()
             printf("Unknown filtering mode %d\n", filtering);
             assert(!"Unknown filtering mode");
         }
-        break;
         break;
     case ODROID_DISPLAY_SCALING_FULL:
         // full height, full width
