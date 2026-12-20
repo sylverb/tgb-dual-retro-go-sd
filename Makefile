@@ -35,10 +35,9 @@ $(CORE_TGBDUAL)/tgbdual_sgb.cpp \
 $(CORE_PORTING)/gw_renderer.cpp \
 $(CORE_PORTING)/main_gb_tgbdual.cpp
 
-# Soft scaling uses firmware ABI imlib_draw_image (device). Host still
-# links src/bilinear.c (see host/Makefile.host).
 CORE_C_SOURCES := \
-$(CORE_PORTING)/gb_i18n.c
+$(CORE_PORTING)/gb_i18n.c \
+$(CORE_PORTING)/gb_scale.c
 
 CORE_C_INCLUDES := \
 -I$(CORE_TGBDUAL) \

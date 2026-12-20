@@ -43,6 +43,7 @@ SECTIONS
       build/tgbdual_apu.o
       build/tgbdual_gb.o
       build/tgbdual_sgb.o
+      build/gb_scale.o
     ) *(.text*)
     *(.rodata*)
     *(.glue_7)
@@ -85,6 +86,7 @@ SECTIONS
     build/tgbdual_apu.o(.text*)
     build/tgbdual_gb.o(.text*)
     build/tgbdual_sgb.o(.text*)
+    build/gb_scale.o(.text*)
     . = ALIGN(4);
     __CORE_ITCM_CODE_END__ = .;
   } >ITCM AT>RAM_EMU :itcm
