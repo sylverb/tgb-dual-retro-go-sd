@@ -310,7 +310,7 @@ static inline void screen_blit_nn(uint16_t *buffer, int32_t dest_width, int32_t 
     }
 }
 
-static void screen_blit_bilinear(uint16_t *buffer, int32_t dest_width)
+static void ensure_gb_scale(void)
 {
     static int gb_scale_ok = -1;
     if (gb_scale_ok < 0) {
@@ -320,6 +320,11 @@ static void screen_blit_bilinear(uint16_t *buffer, int32_t dest_width)
             abort();
         }
     }
+}
+
+static void screen_blit_bilinear(uint16_t *buffer, int32_t dest_width)
+{
+    ensure_gb_scale();
 
     // fast scaling taken from the gba-core (gba_scale.c)
     uint16_t *dest = (uint16_t *)lcd_get_active_buffer();
@@ -330,8 +335,16 @@ static void screen_blit_bilinear(uint16_t *buffer, int32_t dest_width)
         gb_scale_full(buffer, dest, 240);
         return;
     }
-    printf("unsupported dest_width %ld\n", dest_width);
+    printf("unsupported dest_width %d\n", (int)dest_width);
     abort();
+}
+
+static void screen_blit_fit_sharp(uint16_t *buffer)
+{
+    ensure_gb_scale();
+
+    uint16_t *dest = (uint16_t *)lcd_get_active_buffer();
+    gb_scale_fit_sharp(buffer, dest, 240);
 }
 
 static inline void screen_blit_v3to5(uint16_t *buffer) {
@@ -468,10 +481,12 @@ static void gb_process_blit()
         // Full height, borders on the side
         switch (filtering) {
         case ODROID_DISPLAY_FILTER_OFF:
-            /* fall-through */
-        case ODROID_DISPLAY_FILTER_SHARP:
             // crisp nearest neighbor scaling
             screen_blit_nn(tgb_buffer, 266, 240);
+            break;
+        case ODROID_DISPLAY_FILTER_SHARP:
+            // sharp bilinear scaling
+            screen_blit_fit_sharp(tgb_buffer);
             break;
         case ODROID_DISPLAY_FILTER_SOFT:
             // soft bilinear scaling

@@ -49,10 +49,82 @@ static inline int32_t __SMLAD(uint32_t x, uint32_t y, int32_t sum)
 #endif
 #endif
 
+/* Nearest source row on the imlib grid (centre-aligned, rounded, clamped). */
+static inline int near_row(int dy, uint32_t ystep)
+{
+    int r = (int)(((uint32_t)dy * ystep) >> 16);
+    if (r < 0)
+        return 0;
+    if (r > SRC_H - 1)
+        return SRC_H - 1;
+    return r;
+}
+
+/* True when output row dy is the second copy of a doubled source row whose
+ * following source row only gets one output row -- the seam to blend. */
+static int sharp_blend_at(int dy, int out_h, uint32_t ystep)
+{
+    int k = near_row(dy, ystep);
+    if (dy == 0 || dy + 1 >= out_h || near_row(dy - 1, ystep) != k)
+        return 0;                               /* not a 2-row run */
+    if (near_row(dy + 1, ystep) == k)
+        return 0;                               /* not the second copy */
+    return dy + 2 >= out_h || near_row(dy + 2, ystep) != near_row(dy + 1, ystep);
+}
+
 static uint16_t *ring[SLOTS];
 static int ready;
-static uint8_t xtab_idx[2][LCD_W];
-static uint32_t xtab_smuad[2][LCD_W];
+static uint8_t xtab_idx[3][LCD_W];
+static uint32_t xtab_smuad[3][LCD_W];
+
+/* Sharp horizontal for FIT (160 -> 266): where a source column is
+ * doubled and the next column only gets one output column,
+ * the second copy is a 50/50 blend. */
+static void build_xtab_sharp(int slot, int out_w)
+{
+    const uint32_t xratio = ((uint32_t)SRC_W << 16) / (uint32_t)out_w + 1u;
+    int prev_k = -1, prev_len = 0, prev_last = -1;
+    int cur_k = -1, cur_len = 0;
+
+    for (int x = 0; x <= out_w; x++) {
+        int k = -1;                             /* sentinel closes the last run */
+        if (x < out_w) {
+            k = (int)(((uint32_t)x * xratio) >> 16);
+            if (k < 0)
+                k = 0;
+            else if (k >= SRC_W)
+                k = SRC_W - 1;
+        }
+
+        if (k != cur_k) {
+            /* A single-column run just ended: if the run before it was a
+             * doubled one, its second copy becomes the 50/50 seam blend. */
+            if (cur_len == 1 && prev_len == 2 && prev_last >= 0 &&
+                prev_k < SRC_W - 1) {
+                xtab_idx[slot][prev_last] = (uint8_t)prev_k;
+                xtab_smuad[slot][prev_last] = (16u << 16) | 16u;
+            }
+            prev_k = cur_k;
+            prev_len = cur_len;
+            prev_last = x - 1;
+            cur_k = k;
+            cur_len = 1;
+        } else {
+            cur_len++;
+        }
+
+        if (x >= out_w)
+            break;
+        if (k == SRC_W - 1) {
+            /* load_pair needs i0+1 in bounds: take tap1 = s[159] */
+            xtab_idx[slot][x] = SRC_W - 2;
+            xtab_smuad[slot][x] = 32u << 16;
+        } else {
+            xtab_idx[slot][x] = (uint8_t)k;
+            xtab_smuad[slot][x] = 32u;          /* w = 0: pure s[k] */
+        }
+    }
+}
 
 static void build_xtab(int slot, int out_w)
 {
@@ -88,6 +160,7 @@ int gb_scale_init(void)
         ring[i] = (uint16_t *)(m + (size_t)i * LCD_W * 2);
     build_xtab(0, FIT_W);
     build_xtab(1, LCD_W);
+    build_xtab_sharp(2, FIT_W);
     ready = 1;
     return 1;
 }
@@ -156,7 +229,8 @@ static void d2_kick(const uint16_t *a, const uint16_t *b, uint32_t wy, uint16_t 
 }
 #endif
 
-static void scale_rows(const uint16_t *src, uint16_t *dst, int out_w, int out_h, int is_fit)
+static void scale_rows(const uint16_t *src, uint16_t *dst, int out_w, int out_h,
+                       int xtab_slot, int sharp)
 {
     /* imlib's mapping: center-aligned (-0.5 px), 16.16 accumulator. */
     const uint32_t ystep = ((uint32_t)0x10000 * (uint32_t)SRC_H) / (uint32_t)out_h;
@@ -169,7 +243,15 @@ static void scale_rows(const uint16_t *src, uint16_t *dst, int out_w, int out_h,
     for (int dy = 0; dy < out_h; dy++, sy += (int32_t)ystep, dst += LCD_W) {
         int r0 = sy >> 16;
         int r1 = r0 + 1;
-        uint32_t wy = wlut[(sy >> 11) & 0x1F];
+        uint32_t wy;
+        if (sharp) {
+            /* Nearest row, plus a 50/50 blend on the 2:1 seams. */
+            wy = (near_row(dy, ystep) > r0) ? 32u : 0u;
+            if (sharp_blend_at(dy, out_h, ystep))
+                wy = 16u;
+        } else {
+            wy = wlut[(sy >> 11) & 0x1F];
+        }
         if (r0 < 0) {
             r0 = 0;
             r1 = 0;
@@ -191,7 +273,7 @@ static void scale_rows(const uint16_t *src, uint16_t *dst, int out_w, int out_h,
                     if (s != A && s != B && s != ia && s != ib) f = s;
                 }
                 A = f;
-                lane_bilinear(A, src + (size_t)r0 * SRC_W, out_w, is_fit ? 0 : 1);
+                lane_bilinear(A, src + (size_t)r0 * SRC_W, out_w, xtab_slot);
 #ifndef HOST_BUILD
                 SCB_CleanDCache_by_Addr((uint32_t *)A, LCD_W * 2);
 #endif
@@ -205,7 +287,7 @@ static void scale_rows(const uint16_t *src, uint16_t *dst, int out_w, int out_h,
                 if (s != A && s != B && s != ia && s != ib) f = s;
             }
             B = f;
-            lane_bilinear(B, src + (size_t)r1 * SRC_W, out_w, is_fit ? 0 : 1);
+            lane_bilinear(B, src + (size_t)r1 * SRC_W, out_w, xtab_slot);
 #ifndef HOST_BUILD
             SCB_CleanDCache_by_Addr((uint32_t *)B, LCD_W * 2);
 #endif
@@ -222,10 +304,15 @@ static void scale_rows(const uint16_t *src, uint16_t *dst, int out_w, int out_h,
 
 void gb_scale_fit(const uint16_t *src, uint16_t *dst_320_row0, int out_h)
 {
-    scale_rows(src, dst_320_row0 + FIT_HPAD, FIT_W, out_h, 1);
+    scale_rows(src, dst_320_row0 + FIT_HPAD, FIT_W, out_h, 0, 0);
+}
+
+void gb_scale_fit_sharp(const uint16_t *src, uint16_t *dst_320_row0, int out_h)
+{
+    scale_rows(src, dst_320_row0 + FIT_HPAD, FIT_W, out_h, 2, 1);
 }
 
 void gb_scale_full(const uint16_t *src, uint16_t *dst_320_row0, int out_h)
 {
-    scale_rows(src, dst_320_row0, LCD_W, out_h, 0);
+    scale_rows(src, dst_320_row0, LCD_W, out_h, 1, 0);
 }
