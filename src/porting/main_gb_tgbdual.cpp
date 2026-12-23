@@ -238,7 +238,7 @@ static void *Screenshot()
 static void SaveSram() {
     if (!g_gb || !g_gb->get_rom() || !g_gb->get_rom()->has_battery())
         return;
-    if (!ACTIVE_FILE || !ACTIVE_FILE->path)
+    if (!ACTIVE_FILE || !ACTIVE_FILE->path[0] == '\0')
         return;
 
     char *sram_path = odroid_system_get_path(ODROID_PATH_SAVE_SRAM, ACTIVE_FILE->path);
