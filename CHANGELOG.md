@@ -1,6 +1,6 @@
 # Changelog
 
-## [v0.0.5]
+## [v1.0.0]
 
 ### Added
 
@@ -8,12 +8,11 @@
 
 ### Changed
 
-- Default palette is not GBC palette anymore.
+- Improved filters performances.
 
 ### Fixed
 
-- SGB: colorize sprites from the ATTR map (like real hardware / mGBA), not
-  a fixed palette 1 — fixes inverted/wrong OBJ colors in Donkey Kong ’94
+- Nothing.
 
 ### Install
 
