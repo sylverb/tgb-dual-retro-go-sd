@@ -79,7 +79,8 @@ void mbc::reset()
 	huc1_16_8=true;
 	huc1_dat=0;
 
-	if (ref_gb->get_rom()->get_info()->cart_type==0xFD){
+	byte cart = ref_gb->get_rom()->get_info()->cart_type;
+	if (cart == 0xFD || (cart >= 0x19 && cart <= 0x1E)){
 		ext_is_ram=false;
 	}
 }
@@ -674,6 +675,8 @@ void mbc::mbc5_write(word adr,byte dat)
 	switch(adr>>12){
 	case 0:
 	case 1:
+		/* MBC5 RAM enable - https://gbdev.io/pandocs/MBC5.html#0000-1fff---ram-enable-write-only */
+		ext_is_ram = (dat & 0x0F) == 0x0A;
 		break;
 	case 2:
 		mbc5_dat&=0x0100;
