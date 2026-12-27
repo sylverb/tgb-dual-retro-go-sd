@@ -1,6 +1,6 @@
 # Changelog
 
-## [v1.0.0]
+## [v1.0.1]
 
 ### Added
 
@@ -8,11 +8,14 @@
 
 ### Changed
 
-- Improved filters performances.
+- Nothing.
 
 ### Fixed
 
-- Nothing.
+- SRAM saving works again (`SaveSram` path check always succeeded, so saves
+  were never written).
+- MBC5 cart RAM starts disabled and follows the RAM-enable register, so games
+  such as Mole Mania DX no longer overwrite SRAM loaded from the save file.
 
 ### Install
 
