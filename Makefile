@@ -3,6 +3,7 @@
 #   make                  — build + pack → tgbdual.bin
 #   make host             — Linux/macOS SDL binary (same sources)
 #   make host HOST_SDL=3  — same with SDL3
+#   make test             — build regression binary + run suite
 #   make docker           — same build inside Docker (no host toolchain)
 #   make docker_shell     — interactive shell in the builder image
 #

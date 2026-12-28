@@ -2,6 +2,7 @@
 #
 #   make host                     # SDL2
 #   make host HOST_SDL=3          # SDL3
+#   make test                     # build regression binary + run suite
 #   ./tgbdual_host [rom]                    # optional ROM (or HOST_ROM=…)
 #   ./tgbdual_host --system gbc game.gb     # force GB / GBC / SGB
 #   HOST_SYSTEM=sgb ./tgbdual_host game.gb
@@ -74,12 +75,20 @@ HOST_C_SRCS := \
 
 # CORE_CXX_SOURCES already includes gw_core_cxx_support.cpp (sdk/Makefile).
 HOST_CXX_SRCS := $(CORE_CXX_SOURCES)
+# Regression binary: headless platform + capture hooks, same core.
+ifeq ($(HOST_REGRESS),1)
+HOST_BUILD_DIR := build/host/regress
+HOST_BIN       := $(CORE_NAME)_regress_host
+HOST_C_SRCS    := $(filter-out host/host_platform.c,$(HOST_C_SRCS)) host/host_regress.c
+HOST_CXX_SRCS  := $(filter-out %/main_gb_tgbdual.cpp %/gw_core_cxx_support.cpp,$(HOST_CXX_SRCS)) \
+	host/host_regress_core.cpp
+endif
 HOST_C_OBJS   := $(addprefix $(HOST_BUILD_DIR)/,$(HOST_C_SRCS:.c=.o))
 HOST_CXX_OBJS := $(addprefix $(HOST_BUILD_DIR)/,$(HOST_CXX_SRCS:.cpp=.o))
 HOST_OBJS     := $(HOST_C_OBJS) $(HOST_CXX_OBJS)
 HOST_DEPS     := $(HOST_OBJS:.o=.d)
 
-.PHONY: host host_clean
+.PHONY: host host_clean test
 
 host: $(HOST_BIN)
 	$(V)$(ECHO) "[ HOST ]" $(HOST_BIN) "(SDL$(HOST_SDL), PROJECT_KIND=$(PROJECT_KIND))"
@@ -118,9 +127,18 @@ $(HOST_BUILD_DIR)/host/%.o: host/%.c
 	$(V)$(ECHO) [ CC HOST ] $<
 	$(V)$(HOST_CC) $(HOST_CFLAGS) -MMD -MP -MF"$(@:%.o=%.d)" -c $< -o $@
 
+$(HOST_BUILD_DIR)/host/%.o: host/%.cpp
+	$(V)mkdir -p $(dir $@)
+	$(V)$(ECHO) [ CXX HOST ] $<
+	$(V)$(HOST_CXX) $(HOST_CXXFLAGS) -MMD -MP -MF"$(@:%.o=%.d)" -c $< -o $@
+
+test:
+	$(V)$(MAKE) host HOST_REGRESS=1
+	$(V)python3 scripts/regression.py run --no-build
+
 host_clean:
 	$(V)rm -rf build/host
-	$(V)rm -f $(CORE_NAME)_host
+	$(V)rm -f $(CORE_NAME)_host $(CORE_NAME)_regress_host
 
 clean:: host_clean
 
