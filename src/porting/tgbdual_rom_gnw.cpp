@@ -111,8 +111,14 @@ bool rom::load_rom(byte *buf,int size,byte *ram,int ram_size, bool persistent)
 	if (ram)
 		memcpy(sram,ram,ram_size&0xffffff00);
 #else
-	/* DTCM: ITCM is reserved for packed hot code in the standalone core. */
+	/* DTCM first (uncached, DMA-safe for the .srm save path). On G&W the DTCM
+	 * bump pool is only 104K (128K DTCM minus the 24K stack), so a 0x04/128K
+	 * cart cannot fit there; fall back to the RAM_EMU pool in that case. */
 	sram=(byte*)dtc_calloc(1,get_sram_size());
+	if (!sram)
+		sram=(byte*)ram_calloc(1,get_sram_size());
+	if (!sram)
+		return false;
 #endif
 
 	b_loaded     = true;
