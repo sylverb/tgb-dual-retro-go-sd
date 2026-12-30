@@ -61,6 +61,12 @@ On macOS, if `pkg-config sdl2` fails:
 export PKG_CONFIG_PATH="$(brew --prefix)/lib/pkgconfig:${PKG_CONFIG_PATH:-}"
 ```
 
+## Frame regression suite
+
+`make test` compares each game in `tests/regression/suite.tsv` frame by frame
+against its baseline. ROMs are looked up in `$TGB_ROM_ROOT` (default `~/roms`).
+See `python3 scripts/regression.py --help`.
+
 ## Build notes
 
 - Logos use `--logo-invert` (icons are light-on-dark BMPs).

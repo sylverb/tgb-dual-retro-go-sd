@@ -1,0 +1,606 @@
+# tgbdual-regression v4
+case: bugs-bunny-crazy-castle
+system: gb
+rom_sha256: a0bd5d25545de941e719437f7829f4edf32b3a140a399387f96dda2f8059fe4e
+frames: 600
+config: scaling=fit filter=off palette=0 sram=none input=none
+0 ppu=4c0b51ba lcd=066e64a1 pcm=ad6e8901 s.regs=9e936c4e s.rom=e68fba0c s.sram=d8f49994 cpu.banks=a988dff7 cpu.wram=d8f49994 cpu.vram=d8f49994 cpu.hram=c2a8fa9d cpu.oam=aa075363 cpu.aux=e9ec3db1 cpu.clocks=3cd6384e cpu.dma=c9eff1bd cpu.misc=c622f71d s.mbc=bdad50dc s.lcd=2c0351ea s.apu=39d5d291 cpu.af=01b0 cpu.bc=0013 cpu.de=00d8 cpu.hl=014d cpu.sp=fffe cpu.pc=0100 cpu.ime=00 cpu.halt=0 cpu.speed=0 cpu.speed_change=0 cpu.dma_executing=0
+1 ppu=928236fa lcd=c2191e85 s.regs=31f91d35 cpu.hram=42b120b0 cpu.clocks=4a1baafc s.lcd=5a714685 s.apu=6c18fd60 cpu.af=0000 cpu.bc=09c8 cpu.hl=c639 cpu.sp=fffc cpu.pc=03ba
+2 s.regs=a5baf839 cpu.clocks=b8552921 s.apu=04677c22 cpu.bc=038c cpu.hl=cc75
+3 s.regs=234c70cc cpu.wram=91de497e cpu.hram=8e84062f cpu.clocks=d0c9ba5e s.apu=f2af1af1 cpu.af=dc00 cpu.bc=15dc cpu.hl=8224 cpu.sp=cffd cpu.pc=03bc
+4 s.regs=539782ad cpu.clocks=0f2b07df s.apu=d3cbdd4e cpu.af=a000 cpu.bc=0fa0 cpu.hl=8860
+5 s.regs=d0babc95 cpu.clocks=ef25bba5 s.apu=22501875 cpu.af=6400 cpu.bc=0964 cpu.hl=8e9c
+6 s.regs=c20fd16c cpu.clocks=e4eabc6d s.apu=b62f8dbc cpu.af=2800 cpu.bc=0328 cpu.hl=94d8
+7 s.regs=a0950b96 cpu.wram=01006897 cpu.vram=844c54a7 cpu.clocks=072c516c s.apu=4ba7d436 cpu.af=ff00 cpu.bc=00ee cpu.hl=98ec cpu.pc=03c9
+8 s.regs=805f98ca cpu.wram=c076610c cpu.vram=41c6a2af cpu.hram=b32ad0f3 cpu.clocks=c90f4944 s.mbc=d5414aa0 s.apu=cf534f16 cpu.af=0000 cpu.bc=0010 cpu.de=c26c cpu.hl=c16d cpu.sp=cfdb cpu.pc=03df
+9 s.regs=7672e25e cpu.wram=bc85e9c0 cpu.clocks=2d9d8e03 s.apu=ae7a4f2b
+10 s.regs=e2310752 cpu.wram=2588ffab cpu.clocks=dfd30dde s.apu=c605ce69
+11 s.regs=cfd27e81 cpu.wram=a7c9b917 cpu.clocks=0cbfa354 s.apu=a64c88dd
+12 s.regs=62d6b3b3 cpu.wram=06f7b102 cpu.clocks=5a497af9 s.apu=191b79ae
+13 s.regs=2bbe2c8e cpu.wram=9ffaa769 cpu.clocks=85ddfee2 s.apu=72f93fdf
+14 s.regs=8498be84 cpu.wram=72e37390 cpu.clocks=78d7f658 s.apu=b4f08ae9
+15 s.regs=07b580bc cpu.wram=d3dd7b85 cpu.clocks=9d0d21a1 s.apu=ef628759
+16 s.regs=f198fa28 cpu.wram=4ad06dee cpu.clocks=8670b640 s.apu=86bf883e
+17 s.regs=ad8f748c cpu.wram=b1c5a5b6 cpu.vram=f404a465 cpu.hram=3b80709e cpu.clocks=ebad019a s.apu=cfbbc246 cpu.af=0500 cpu.bc=050c cpu.de=82f4 cpu.hl=62f4 cpu.sp=cff5 cpu.pc=03e3
+18 s.regs=de1deb56 cpu.wram=d1eb0d35 cpu.vram=c47469ad cpu.clocks=44395978 s.apu=540bd6b3 cpu.af=cf00 cpu.bc=0fc7 cpu.de=8839 cpu.hl=7039 cpu.pc=03e4
+19 s.regs=477bb8b6 cpu.vram=90a989c6 cpu.clocks=34d22e07 s.apu=b914b95b cpu.af=8000 cpu.bc=0a81 cpu.de=8d7f cpu.hl=7580 cpu.pc=03e0
+20 s.regs=4cccd52c cpu.vram=35819410 cpu.clocks=3c0435f4 s.apu=8c97503d cpu.af=0500 cpu.bc=053a cpu.de=92c6 cpu.hl=7ac6 cpu.pc=03e3
+21 s.regs=404581b4 cpu.wram=34669684 cpu.vram=f1ac0852 cpu.hram=9bc9d18d cpu.clocks=850a9497 s.apu=8a5cf17b cpu.af=0000 cpu.bc=0010 cpu.de=c26c cpu.hl=c16d cpu.sp=cfe1 cpu.pc=03df
+22 s.regs=d40664b8 cpu.wram=10442832 cpu.hram=ad8e71fb cpu.clocks=6131ab6f s.apu=d417ff92 cpu.bc=0000 cpu.de=c15c cpu.hl=c27c cpu.sp=cfdf cpu.pc=03e3
+23 s.regs=16bdc59c cpu.wram=c324edb1 cpu.clocks=eb3e2610 s.apu=ee11d8b1 cpu.sp=cfe1
+24 s.regs=eefc645f cpu.wram=c292876f cpu.hram=9bc9d18d cpu.clocks=2843bbb8 s.apu=8cfbab5e cpu.bc=0010 cpu.de=c26c cpu.hl=c16d cpu.sp=cfdf cpu.pc=03df
+25 s.regs=85345cf0 cpu.wram=fa99ebdd cpu.hram=ba075a87 cpu.clocks=eb1378dd s.apu=952db115 cpu.af=0250 cpu.bc=0000 cpu.de=9800 cpu.hl=ff92 cpu.sp=cfe5 cpu.pc=065f
+26 s.regs=dee9ae34 cpu.wram=6d9b3ad2 cpu.vram=cef94b18 cpu.hram=7a0823ce cpu.clocks=8566424f s.mbc=6cdd6bfe s.apu=0fc70d38 cpu.af=1313 cpu.bc=99d3 cpu.de=003d cpu.hl=790a cpu.sp=cff7 cpu.pc=04b2
+27 s.regs=c50e2198 cpu.wram=5478e3c0 cpu.vram=0ce3b45e cpu.hram=a8c50c8d cpu.clocks=36bce70a s.mbc=d5414aa0 s.apu=c644d0da cpu.af=0000 cpu.bc=0010 cpu.de=c26c cpu.hl=c16d cpu.sp=cfe1 cpu.pc=03df
+28 ppu=e81c9e2b lcd=3af5c9d1 s.regs=f5dc3b04 cpu.wram=5f75d65c cpu.clocks=ce411902 s.apu=68567baa cpu.sp=cfdb
+29 ppu=17bea674 lcd=c8222cf0 s.regs=0d9d9ac7 cpu.wram=a0d81ddc cpu.clocks=1535840a s.apu=19e3d832
+30 s.regs=062af75d cpu.wram=39d50bb7 cpu.clocks=edc87a02 s.apu=b7f17342
+31 ppu=4b02b7eb lcd=c0aa0e6d s.regs=b1e6b0d5 cpu.wram=aee11e7a cpu.clocks=63a913a8 s.apu=139d77d9
+32 ppu=9b9305f2 lcd=a1893387 s.regs=ba51dd4f cpu.wram=0fdf166f cpu.clocks=a39e2856 s.apu=a33fc871
+33 s.regs=50515417 cpu.wram=96d20004 cpu.clocks=5227420a s.apu=7ddccfa3
+34 ppu=10b6a698 lcd=4ee369a4 s.regs=c9561da2 cpu.wram=6ebe878c cpu.clocks=ba62779f s.apu=ee0f5f5c
+35 ppu=143c0451 lcd=ab73e246 s.regs=c2e17038 cpu.wram=cf808f99 cpu.clocks=9c970e4e s.apu=b686989d
+36 s.regs=3aa0d1fb cpu.wram=568d99f2 cpu.clocks=99770f6e s.apu=7426e260
+37 s.regs=fe89aba9 cpu.wram=9fd101c4 cpu.clocks=ce8be6a2 s.apu=5441b9c5 cpu.sp=cfe1
+38 s.regs=9a12e796 cpu.wram=67df7af5 cpu.clocks=f8262d31 s.apu=fe62d0b0
+39 s.regs=91a58a0c cpu.wram=5410f2ae cpu.clocks=c982faec s.apu=635f3f9e
+40 s.regs=f0763d4d cpu.wram=0126e0bc cpu.clocks=9e974dce s.apu=5bbc3417
+41 s.regs=69106ead cpu.wram=32e968e7 cpu.clocks=3f2c13c4 s.apu=96d3cfd6
+42 s.regs=62a70337 cpu.wram=66b9f00a cpu.clocks=c89566ab s.apu=96b750d2
+43 s.regs=5578b53c cpu.wram=55767851 cpu.clocks=7bc57937 s.apu=7f33181d
+44 s.regs=5ecfd8a6 cpu.wram=ce18c1d0 cpu.clocks=86ececbc s.apu=7b287be6
+45 s.regs=8853cf0d cpu.wram=fdd7498b cpu.clocks=6b01d084 s.apu=c817037d
+46 s.regs=83e4a297 cpu.wram=a987d166 cpu.clocks=9d809209 s.apu=436ef7d1
+47 s.regs=e23715d6 cpu.wram=9a48593d cpu.clocks=dffca8ef s.apu=61cc5cec
+48 s.regs=7b514636 cpu.wram=442ba425 cpu.clocks=a0d36acd s.apu=1fb67e48
+49 s.regs=70e62bac cpu.wram=77e42c7e cpu.clocks=bba4a698 s.apu=b608d00e
+50 s.regs=47399da7 cpu.wram=23b4b493 cpu.clocks=ee36fb2b s.apu=b7a7e0a8
+51 s.regs=4c8ef03d cpu.wram=107b3cc8 cpu.clocks=d1ee9073 s.apu=0ff1505a
+52 s.regs=9a12e796 cpu.wram=8b158549 cpu.clocks=e2973063 s.apu=0fdbf1a4
+53 s.regs=92ece7b7 cpu.wram=b8da0d12 cpu.clocks=4eb38c05 s.apu=0af5972a
+54 s.regs=f0763d4d cpu.wram=ec8a95ff cpu.clocks=a55d9c12 s.apu=11e4c33c
+55 s.regs=69106ead cpu.wram=df451da4 cpu.clocks=259d0e96 s.apu=676aeec2
+56 s.regs=ad3914ff cpu.wram=8b3c698e cpu.clocks=943fbe84 s.apu=eaa878da
+57 s.regs=5578b53c cpu.wram=b8f3e1d5 cpu.clocks=a2100b38 s.apu=a444d0be
+58 s.regs=5ecfd8a6 cpu.wram=eca37938 cpu.clocks=622730c6 s.apu=14e66f16
+59 s.regs=0380f114 cpu.wram=df6cf163 cpu.clocks=04c599b2 s.apu=4528afba
+60 s.regs=80adcf2c cpu.wram=440248e2 cpu.clocks=e11f4e4b s.apu=1ebaa20a
+61 s.regs=e23715d6 cpu.wram=77cdc0b9 cpu.clocks=3ee31f16 s.apu=a40b8097
+62 s.regs=7b514636 cpu.wram=239d5854 cpu.clocks=7cd27341 s.apu=6ec87e60
+63 s.regs=bf783c64 cpu.wram=1052d00f cpu.clocks=374bf876 s.apu=41f72fa9
+64 s.regs=47399da7 cpu.wram=ce312d17 cpu.clocks=0a613ca0 s.apu=9de7418c
+65 s.regs=4c8ef03d cpu.wram=fdfea54c cpu.clocks=083be27c s.apu=d48698f9
+66 s.regs=11c1d98f cpu.wram=a9ae3da1 cpu.clocks=94e2702d s.apu=27b59f84
+67 s.regs=92ece7b7 cpu.wram=9a61b5fa cpu.clocks=b3c95907 s.apu=c06a413d
+68 s.regs=f0763d4d cpu.wram=010f0c7b cpu.clocks=58274910 s.apu=db7b152b
+69 s.regs=a68e7965 cpu.wram=32c08420 cpu.clocks=b0c35900 s.apu=35c4d382
+70 s.regs=ad3914ff cpu.wram=66901ccd cpu.clocks=4deacc8b s.apu=31dfb079
+71 s.regs=5578b53c cpu.wram=555f9496 cpu.clocks=8f2f58fb s.apu=e53bd106
+72 s.regs=97c31418 cpu.wram=ce62f499 cpu.clocks=cd41cbb3 s.apu=670fd9d3
+73 s.regs=0380f114 cpu.wram=fdad7cc2 cpu.clocks=3f0f486e s.apu=0f705891
+74 s.regs=80adcf2c cpu.wram=a9fde42f cpu.clocks=e7cb31e2 s.apu=e05b8972
+75 s.regs=2da9021e cpu.wram=9a326c74 cpu.clocks=5bbb352d s.apu=4db9d7ef
+76 s.regs=b4cf51fe cpu.wram=015cd5f5 cpu.clocks=17f6e5ff s.apu=a21176c4
+77 s.regs=bf783c64 cpu.wram=32935dae cpu.clocks=344bec5c s.apu=151fcc5a
+78 s.regs=47399da7 cpu.wram=66c3c543 cpu.clocks=347f86ff s.apu=7db67e2c
+79 s.regs=85823c83 cpu.wram=550c4d18 cpu.clocks=be700b80 s.apu=47b0590f
+80 s.regs=11c1d98f cpu.wram=8b6fb000 cpu.clocks=8e536d7f s.apu=d60cbe90
+81 s.regs=92ece7b7 cpu.wram=b8a0385b cpu.clocks=880388db s.apu=8a32b616
+82 s.regs=3fe82a85 cpu.wram=ecf0a0b6 cpu.clocks=211a01d0 s.apu=3d91483f
+83 s.regs=a68e7965 cpu.wram=df3f28ed cpu.clocks=aa724452 s.apu=c47df296
+84 s.regs=ad3914ff cpu.wram=4451916c cpu.clocks=528fba5a s.apu=6a6f59e6
+85 s.regs=deab8b25 cpu.wram=779e1937 cpu.clocks=1b45bb66 s.apu=5c7a80ae
+86 s.regs=97c31418 cpu.wram=23ce81da cpu.clocks=c4d13f7d s.apu=3798c6df
+87 s.regs=0380f114 cpu.wram=10010981 cpu.clocks=78f8ed0c s.apu=5efbd6bb
+88 s.regs=4f33d8e4 cpu.wram=44787dab cpu.clocks=d47d74ef s.apu=26b9e663
+89 s.regs=2da9021e cpu.wram=77b7f5f0 cpu.clocks=38e33742 s.apu=0dda4771
+90 s.regs=b4cf51fe cpu.wram=23e76d1d cpu.clocks=42189ee3 s.apu=d9a9ad5e
+91 s.regs=bc3151df cpu.wram=1028e546 cpu.clocks=fc25fcfb s.apu=f6b49e60
+92 s.regs=cceaa3be cpu.wram=8b465cc7 cpu.clocks=e4e2d42a s.apu=c194425d
+93 s.regs=85823c83 cpu.wram=b889d49c cpu.clocks=e5e2cc19 s.apu=1963dd49
+94 s.regs=11c1d98f cpu.wram=ecd94c71 cpu.clocks=f4267d99 s.apu=76b0593d
+95 s.regs=5d72f07f cpu.wram=df16c42a cpu.clocks=be61a655 s.apu=e6d9118c
+96 s.regs=3fe82a85 cpu.wram=01753932 cpu.clocks=66eda4b2 s.apu=6c1ac615
+97 s.regs=a68e7965 cpu.wram=32bab169 cpu.clocks=c756fab8 s.apu=a1753dd4
+98 s.regs=ae707944 cpu.wram=66ea2984 cpu.clocks=8684c806 s.apu=869c01b0
+99 s.regs=deab8b25 cpu.wram=5525a1df cpu.clocks=59667587 s.apu=a7f8c60f
+100 s.regs=97c31418 cpu.wram=ce4b185e cpu.clocks=83269a1f s.apu=661348f5
+101 s.regs=cc1ee6dc cpu.wram=fd849005 cpu.clocks=383757d8 s.apu=2dbcf4df
+102 s.regs=4f33d8e4 cpu.wram=a9d408e8 cpu.clocks=ea63ceb0 s.apu=c6e8d9c3
+103 s.regs=2da9021e cpu.wram=9a1b80b3 cpu.clocks=27864193 s.apu=566aaeee
+104 s.regs=3f1c6fe7 cpu.wram=44dfceb7 cpu.clocks=ca171f85 s.apu=6fb0f69a
+105 s.regs=bc3151df cpu.wram=771046ec cpu.clocks=cc47fa21 s.apu=338efe1c
+106 s.regs=cceaa3be cpu.wram=2340de01 cpu.clocks=e236ab83 s.apu=3f756925
+107 s.regs=4a1c2b4b cpu.wram=108f565a cpu.clocks=8b123124 s.apu=7fb31d66
+108 s.regs=de5fce47 cpu.wram=8be1efdb cpu.clocks=9f02eb27 s.apu=ba695199
+109 s.regs=5d72f07f cpu.wram=b82e6780 cpu.clocks=a198cb75 s.apu=f8e74dc7
+110 s.regs=3fe82a85 cpu.wram=ec7eff6d cpu.clocks=5d27756e s.apu=2642313e
+111 s.regs=2d5d477c cpu.wram=dfb17736 cpu.clocks=4f597bde s.apu=176c6610
+112 s.regs=ae707944 cpu.wram=01d28a2e cpu.clocks=924969d1 s.apu=524e7f78
+113 s.regs=deab8b25 cpu.wram=321d0275 cpu.clocks=6778cfd8 s.apu=47a9f9af
+114 s.regs=585d03d0 cpu.wram=664d9a98 cpu.clocks=f1b305d9 s.apu=0f9b82b6
+115 s.regs=cc1ee6dc cpu.wram=558212c3 cpu.clocks=22864a8a s.apu=dc05d5cb
+116 s.regs=4f33d8e4 cpu.wram=ceecab42 cpu.clocks=c75c9d73 s.apu=8797d87b
+117 s.regs=ab5f8aeb cpu.wram=fd232319 cpu.clocks=a9b95108 s.apu=9c44c4fd
+118 s.regs=3f1c6fe7 cpu.wram=a973bbf4 cpu.clocks=b87de088 s.apu=f3974089
+119 s.regs=bc3151df cpu.wram=9abc33af cpu.clocks=9f56c9a2 s.apu=14489e30
+120 s.regs=0374b476 cpu.wram=cec54785 cpu.clocks=ceceaf69 s.apu=00b87f65
+121 s.regs=4a1c2b4b cpu.wram=fd0acfde cpu.clocks=fcaca5aa s.apu=499d63fe
+122 s.regs=de5fce47 cpu.wram=a95a5733 cpu.clocks=d5a2d1dc s.apu=38fef352
+123 s.regs=d6a1ce66 cpu.wram=9a95df68 cpu.clocks=603764c2 s.apu=9881573b
+124 s.regs=b91ea270 cpu.wram=01fb66e9 cpu.clocks=cf7d070e s.apu=e3345141
+125 s.regs=2d5d477c cpu.wram=3234eeb2 cpu.clocks=05f94125 s.apu=95fbc4db
+126 s.regs=ae707944 cpu.wram=6664765f cpu.clocks=e5f7fd5f s.apu=646001e0
+127 s.regs=11359ced cpu.wram=55abfe04 cpu.clocks=4b80cb32 s.apu=7864efef
+128 s.regs=585d03d0 cpu.wram=8bc8031c cpu.clocks=a2a2365a s.apu=285de29a
+129 s.regs=cc1ee6dc cpu.wram=b8078b47 cpu.clocks=50ecb587 s.apu=402263d8
+130 s.regs=c4e0e6fd cpu.wram=ec5713aa cpu.clocks=1a96503f s.apu=e8a9c8eb
+131 s.regs=ab5f8aeb cpu.wram=df989bf1 cpu.clocks=848602cb s.apu=dd3bc545
+132 s.regs=3f1c6fe7 cpu.wram=44f62270 cpu.clocks=a2ccfdda s.apu=022e619d
+133 s.regs=73af4617 cpu.wram=7739aa2b cpu.clocks=edc35664 s.apu=7dc05473
+134 s.regs=0374b476 cpu.wram=236932c6 cpu.clocks=f0d01536 s.apu=e0e940c5
+135 s.regs=4a1c2b4b cpu.wram=10a6ba9d cpu.clocks=e861047d s.apu=9d4f1d36
+136 s.regs=dd16a3fc cpu.wram=8b9bda92 cpu.clocks=408a794b s.apu=7b670e56
+137 s.regs=d6a1ce66 cpu.wram=b85452c9 cpu.clocks=5bfdb51e s.apu=d2d9a010
+138 s.regs=b91ea270 cpu.wram=ec04ca24 cpu.clocks=d0846a2e s.apu=fd0a0d0a
+139 s.regs=e2c350b4 cpu.wram=dfcb427f cpu.clocks=6eddd79b s.apu=5922cc7f
+140 s.regs=61ee6e8c cpu.wram=44a5fbfe cpu.clocks=8b070062 s.apu=02b0c1cf
+141 s.regs=11359ced cpu.wram=776a73a5 cpu.clocks=4d54b49b s.apu=8685c497
+142 s.regs=585d03d0 cpu.wram=233aeb48 cpu.clocks=92c03080 s.apu=ed6782e6
+143 s.regs=cf578b67 cpu.wram=10f56313 cpu.clocks=c5c41d10 s.apu=03bb9edc
+144 s.regs=c4e0e6fd cpu.wram=ce969e0b cpu.clocks=05f326ee s.apu=b3192174
+145 s.regs=ab5f8aeb cpu.wram=fd591650 cpu.clocks=ba98b894 s.apu=3d6afae5
+146 s.regs=f082782f cpu.wram=a9098ebd cpu.clocks=e203470e s.apu=716943f9
+147 s.regs=73af4617 cpu.wram=9ac606e6 cpu.clocks=aa34f306 s.apu=2c4bda59
+148 s.regs=0374b476 cpu.wram=01a8bf67 cpu.clocks=b2f3dbd7 s.apu=1b6b0664
+149 s.regs=c1cf1552 cpu.wram=3267373c cpu.clocks=214d5fd0 s.apu=843ce3a0
+150 s.regs=dd16a3fc cpu.wram=6637afd1 cpu.clocks=2daec7a1 s.apu=1e6fc114
+151 s.regs=d6a1ce66 cpu.wram=55f8278a cpu.clocks=1c0a107c s.apu=83522e3a
+152 s.regs=7680b5b8 cpu.wram=018153a0 cpu.clocks=e6e644a0 s.apu=91e1aa90
+153 s.regs=e2c350b4 cpu.wram=324edbfb cpu.clocks=14a8c77d s.apu=f99e2bd2
+154 s.regs=61ee6e8c cpu.wram=661e4316 cpu.clocks=d095c7fb s.apu=5c634589
+155 s.regs=d8395053 cpu.wram=55d1cb4d cpu.clocks=baa09c5d s.apu=ff5715e7
+156 s.regs=d38e3dc9 cpu.wram=cebf72cc cpu.clocks=478909d6 s.apu=fb4c761c
+157 s.regs=cf578b67 cpu.wram=fd70fa97 cpu.clocks=902a660c s.apu=78034546
+158 s.regs=c4e0e6fd cpu.wram=a920627a cpu.clocks=66ab2481 s.apu=f37ab1ea
+159 s.regs=64c19d23 cpu.wram=9aefea21 cpu.clocks=892efd99 s.apu=fb8895f4
+160 s.regs=f082782f cpu.wram=448c1739 cpu.clocks=a5f4e26c s.apu=20e2cdd3
+161 s.regs=73af4617 cpu.wram=77439f62 cpu.clocks=a3a407c8 s.apu=7cdcc555
+162 s.regs=ca7878c8 cpu.wram=2313078f cpu.clocks=01f04259 s.apu=67dabacd
+163 s.regs=c1cf1552 cpu.wram=10dc8fd4 cpu.clocks=3e282901 s.apu=df8c0a3f
+164 s.regs=dd16a3fc cpu.wram=8bb23655 cpu.clocks=371fdaf3 s.apu=efd6e000
+165 s.regs=193fd9ae cpu.wram=b87dbe0e cpu.clocks=653758bc s.apu=65b8732e
+166 s.regs=7680b5b8 cpu.wram=ec2d26e3 cpu.clocks=dd2c957c s.apu=dbb95dbb
+167 ppu=9f19a73b lcd=4419b865 s.regs=697174f8 cpu.wram=5ea8a0a7 cpu.clocks=0e19da2f s.apu=08270ac6 cpu.sp=cfd9
+168 ppu=9b9305f2 lcd=a1893387 s.regs=618f74d9 cpu.wram=67c66fbf cpu.clocks=41b75414 s.apu=0aa5697e
+169 s.regs=538b741f cpu.wram=151bf18f cpu.clocks=84be2602 s.apu=1f062a47
+170 ppu=c72f146d lcd=a901111a s.regs=f6f25e6e cpu.wram=c2d476df cpu.clocks=44891dfc s.apu=afa495ef
+171 ppu=17bea674 lcd=c8222cf0 s.regs=25b5ff08 cpu.wram=fbbab9c7 cpu.clocks=fb0ef0b2 s.apu=b4da4de2
+172 s.regs=2e029292 cpu.wram=896727f7 cpu.clocks=03f30eba s.apu=1ac8e692
+173 ppu=6d200ea5 lcd=30cefba4 s.regs=7ad88982 cpu.wram=cda786d7 cpu.clocks=8ffa8230 s.apu=0569be8c
+174 ppu=928236fa lcd=c2191e85 s.regs=ee9b6c8e cpu.wram=f4c949cf cpu.clocks=9e3e33b0 s.apu=6aba3af8
+175 s.regs=e6656caf cpu.wram=8614d7ff cpu.clocks=2bab86ae s.apu=cac59e91
+176 s.regs=03a5dcd4 cpu.wram=7c4a75d1 cpu.hram=088cad9e cpu.clocks=c0af0423 s.apu=4a22a62b cpu.af=1500 cpu.bc=0515 cpu.de=82eb cpu.hl=62eb cpu.sp=cff3 cpu.pc=03de
+177 s.regs=0812b14e cpu.wram=b4e9f5ad cpu.clocks=c8791fd0 s.apu=7fa14f4d cpu.af=df00 cpu.bc=0fd0 cpu.de=8830 cpu.hl=7030
+178 s.regs=f053108d cpu.clocks=0f68e023 s.apu=014ce6b9 cpu.af=d800 cpu.bc=0a8a cpu.de=8d77 cpu.hl=7577 cpu.pc=03e1
+179 s.regs=347a6adf cpu.clocks=4ee1b5ca s.apu=171f32b7 cpu.af=4700 cpu.bc=0543 cpu.de=92bd cpu.hl=7abd cpu.pc=03de
+180 s.regs=e2e67d74 cpu.wram=b2b80da6 cpu.hram=890b8787 cpu.clocks=a897a2c9 s.mbc=6cdd6bfe s.apu=73a88345 cpu.af=0100 cpu.bc=0000 cpu.de=9800 cpu.hl=8000 cpu.sp=cff1 cpu.pc=1064
+181 s.regs=8fbc9ead cpu.wram=77feec68 cpu.hram=a8c50c8d cpu.clocks=558dcb7f s.mbc=d5414aa0 s.apu=2f59be80 cpu.af=0000 cpu.bc=0010 cpu.de=c26c cpu.hl=c16d cpu.sp=cfdf cpu.pc=03df
+182 s.regs=ee6f29ec cpu.wram=e9b85fff cpu.hram=9e82acfb cpu.clocks=0d5cc900 s.apu=84dff845 cpu.bc=0000 cpu.de=c15c cpu.hl=c27c cpu.sp=cfdd cpu.pc=03e3
+183 s.regs=77097a0c cpu.wram=72ddfb0b cpu.hram=00520252 cpu.clocks=f6c33606 s.apu=4290f3ec cpu.af=0700 cpu.bc=0744 cpu.de=c27c cpu.hl=4067 cpu.sp=cfe1 cpu.pc=070b
+184 pcm=fc3fe842 s.regs=7cbe1796 cpu.wram=b5a68f96 cpu.hram=b0ce1f7a cpu.clocks=d57e3fa5 s.apu=9816a39c cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfdf cpu.pc=06c3
+185 pcm=8634ebfb s.regs=69c1060f cpu.wram=a8b2eee0 cpu.vram=e886d30f cpu.hram=b2b1e094 cpu.clocks=a1a5df71 s.mbc=6cdd6bfe s.apu=333d7719 cpu.af=0503 cpu.bc=99a5 cpu.de=005f cpu.hl=7897 cpu.sp=cff5 cpu.pc=04b2
+186 pcm=c2ffefb3 s.regs=b09d2887 cpu.wram=fa7c484e cpu.vram=e378ecef cpu.hram=984e853b cpu.clocks=b009bbb7 s.mbc=d5414aa0 s.apu=0dc80393 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+187 ppu=a3409671 lcd=2af16740 pcm=2d79975e s.regs=1cf2d736 cpu.wram=54b756d3 cpu.clocks=e9712aa2 s.apu=8a877a44 cpu.sp=cfdb
+188 ppu=6949b713 lcd=5e6bf06b pcm=9bd8117f s.regs=1745baac cpu.wram=e65beb55 cpu.clocks=1458bf29 s.apu=4401e27d
+189 pcm=acd3aeab s.regs=6abbfe21 cpu.wram=03d3ae9c cpu.hram=ae09254d cpu.clocks=ab7571f4 s.apu=6b59aa31 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfd9 cpu.pc=03e1
+190 ppu=f710e2a2 lcd=a90b4cf9 pcm=6543d104 s.regs=50365cc6 cpu.wram=1ee14a2a cpu.hram=5fbae106 cpu.clocks=a2604295 s.apu=55867fc8 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfdb cpu.pc=06c3
+191 ppu=b39abe1b lcd=64e71dc0 pcm=a231b79f s.regs=1c857536 cpu.wram=6025bdad cpu.clocks=f10a8bd0 s.apu=904d3438
+192 pcm=14a1ac17 s.regs=7e1fafcc cpu.wram=566a7d20 cpu.clocks=29868937 s.apu=bcf7c9c7
+193 ppu=b0e21ad8 lcd=4a0a7d15 pcm=def99daa s.regs=bcc514bd cpu.wram=0f680e19 cpu.hram=ea7d4952 cpu.clocks=1be483f4 s.apu=c4b7ca0c
+194 ppu=47825cd2 lcd=87a96697 pcm=7b412425 s.regs=2bcf9c0a cpu.wram=7db99fe4 cpu.hram=c102064f cpu.clocks=bd734247 s.apu=575dc267
+195 pcm=0c994863 s.regs=2078f190 cpu.wram=812d1095 cpu.hram=de585585 cpu.clocks=8c8f29e1 s.apu=4747b0c2 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfd9 cpu.pc=03e1
+196 pcm=e067262e s.regs=5d86b51d cpu.wram=70446c49 cpu.hram=3c82d4be cpu.clocks=cc4db79a s.apu=70a6f661 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+197 pcm=dbe9a4be s.regs=065b47d9 cpu.wram=4643fe3e cpu.hram=4d57732b cpu.clocks=6e7168d4 s.apu=123f20f8
+198 pcm=7f359580 s.regs=857679e1 cpu.wram=78745cfe cpu.clocks=8babbf2d s.apu=26209333
+199 pcm=48a19026 s.regs=e7eca31b cpu.wram=57e4f82a cpu.clocks=439a5b8d s.apu=12029028
+200 pcm=b26ac875 s.regs=2557023f cpu.wram=738f4de5 cpu.clocks=367a8654 s.apu=69fce62c
+201 pcm=fd6a4529 s.regs=398eb491 cpu.wram=7c89ed18 cpu.hram=1ced9cbd cpu.clocks=f8305c8d s.apu=7f0919eb cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+202 pcm=4122e1a6 s.regs=3239d90b cpu.wram=dbc214b1 cpu.hram=5814d890 cpu.clocks=db8d552e s.apu=c7742eec cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d
+203 pcm=cf80271d s.regs=80598a4e cpu.wram=68bc2560 cpu.hram=0c02d264 cpu.clocks=ef0e2b3a s.apu=5b0faa01 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+204 pcm=66742967 s.regs=141a6f42 cpu.wram=b3346a90 cpu.hram=7dd775f1 cpu.clocks=feca9aba s.apu=8817a7b2
+205 pcm=d4d5cf5e s.regs=9737517a cpu.wram=4d1aea9e cpu.clocks=aa984c49 s.apu=c0c21e42
+206 pcm=a5b7fcde s.regs=f5ad8b80 cpu.wram=fff7d5cd cpu.hram=7ff89376 cpu.clocks=4ade8b58 s.apu=05e9ca1f
+207 pcm=c18d527a s.regs=37162aa4 cpu.wram=5227ce92 cpu.hram=5487dc6b cpu.clocks=c0d10627 s.apu=0049634f
+208 pcm=adf1c878 s.regs=2bcf9c0a cpu.wram=ed8152a4 cpu.hram=62c07c1d cpu.clocks=36511908 s.apu=7f780680 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+209 pcm=22526031 s.regs=2078f190 cpu.wram=cdb8784c cpu.hram=9373b856 cpu.clocks=e1f32b70 s.apu=856e9a8e cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+210 pcm=079784be s.regs=9218a2d5 cpu.wram=716b1f9f cpu.clocks=e64afbef s.apu=92a24f38
+211 pcm=7edcc493 s.regs=065b47d9 cpu.wram=ca184eaa cpu.clocks=30abdf3f s.apu=af0c53e3
+212 pcm=7fb2c3f9 s.regs=857679e1 cpu.wram=e62c3b3c cpu.hram=406d9afe cpu.clocks=cc5c1a4f s.apu=11d674a8
+213 pcm=716ced0b s.regs=2ee06fa5 cpu.wram=a869ba04 cpu.hram=6b12d5e3 cpu.clocks=a80b11b0 s.apu=8524c7c5
+214 pcm=1437b5de s.regs=2557023f cpu.wram=502e4787 cpu.clocks=5522843b s.apu=062f7c60
+215 pcm=5b26793d s.regs=398eb491 cpu.wram=50ec62fd cpu.hram=74488629 cpu.clocks=adde2791 s.apu=baa6bd61 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+216 pcm=0afd3ed4 s.regs=fda7cec3 cpu.wram=ae3603ef cpu.hram=96920712 cpu.clocks=213a858d s.apu=5a137249 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+217 pcm=a595f6e1 s.regs=80598a4e cpu.wram=2235bbdd cpu.hram=e747a087 cpu.clocks=898242d6 s.apu=73445806
+218 pcm=7673caf7 s.regs=141a6f42 cpu.wram=cd3e1d47 cpu.clocks=a5585d23 s.apu=e1a6e587
+219 pcm=41145c91 s.regs=1ce46f63 cpu.wram=05845974 cpu.clocks=151983be s.apu=706c99dd
+220 pcm=af267e06 s.regs=3ca1473e cpu.wram=c851da12 cpu.hram=80baef67 cpu.clocks=e06c1bae s.apu=caa7e613
+221 pcm=bfa5a9ee s.regs=37162aa4 cpu.wram=65433218 cpu.hram=9fe0bcad cpu.clocks=e95ab5fe s.apu=ba17dcdc cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+222 pcm=f1069002 s.regs=2bcf9c0a cpu.wram=caccb52e cpu.hram=bace59ab cpu.clocks=cae6e1ff s.apu=ac615017 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+223 pcm=fe0c1535 s.regs=efe6e658 cpu.wram=66bf0b32 cpu.hram=cb1bfe3e cpu.clocks=8ad7bdce s.apu=b0f71f4e
+224 pcm=815db593 s.regs=9218a2d5 cpu.wram=c67192cd cpu.clocks=f92f8d3e s.apu=60640cab
+225 pcm=b2b03f0a s.regs=065b47d9 cpu.wram=8652e7b9 cpu.hram=7ff89376 cpu.clocks=0eb56560 s.apu=b5f6d9c1
+226 pcm=217e7768 s.regs=0ea547f8 cpu.wram=94818046 cpu.hram=5487dc6b cpu.clocks=411beb5b s.apu=88d2340a
+227 pcm=48e9381b s.regs=2ee06fa5 cpu.wram=184877cc cpu.hram=62c07c1d cpu.clocks=b94a679f s.apu=683902b8 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+228 pcm=78a4f648 s.regs=2557023f cpu.wram=e690bde8 cpu.hram=9373b856 cpu.clocks=4a47f2ea s.apu=ae7a96c3 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+229 pcm=914a1332 s.regs=f610a359 cpu.wram=4b66fcaf cpu.clocks=e9a57d5f s.apu=067f18d8
+230 pcm=2bb23038 s.regs=fda7cec3 cpu.wram=1d210100 cpu.clocks=11588357 s.apu=ec543085
+231 pcm=a66ae8fc s.regs=80598a4e cpu.wram=cbfb7860 cpu.clocks=93335f84 s.apu=84883eb6
+232 pcm=ff5f7299 s.regs=175302f9 cpu.wram=39282e37 cpu.hram=406d9afe cpu.clocks=35a49e37 s.apu=36d51b50
+233 pcm=23eaf3fd s.regs=1ce46f63 cpu.wram=b52b9605 cpu.hram=6b12d5e3 cpu.clocks=2b0739e1 s.apu=5dc7229f
+234 pcm=f0ae3964 s.regs=3ca1473e cpu.wram=468e1da1 cpu.hram=e4e1730e cpu.clocks=e46b7fb8 s.apu=cb87ca71 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+235 pcm=1847f21d s.regs=f8883d6c cpu.wram=6d51b534 cpu.hram=af34ce4b cpu.clocks=66f36121 s.apu=43329acf cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+236 pcm=575cceaa s.regs=e4518bc2 cpu.wram=197a5fab cpu.hram=dee169de cpu.clocks=6fc492d3 s.apu=ba816d70
+237 pcm=f8da24f9 s.regs=efe6e658 cpu.wram=8235bc80 cpu.clocks=4c799b70 s.apu=62026995
+238 pcm=10bd03c9 s.regs=9218a2d5 cpu.wram=93e61980 cpu.clocks=0937d2f3 s.apu=dbf02c4a
+239 pcm=72130fe9 s.regs=05122a62 cpu.wram=ba004e40 cpu.clocks=504f43e6 s.apu=594b31d1
+240 pcm=cb765831 s.regs=0ea547f8 cpu.wram=1bfa79ce cpu.hram=d62126e9 cpu.clocks=5979edb6 s.apu=ea2dc45d cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+241 pcm=7f2262f9 s.regs=2ee06fa5 cpu.wram=3397e08d cpu.hram=01e77314 cpu.clocks=5b8f41a6 s.apu=fe132784 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+242 pcm=88636502 s.regs=eac915f7 cpu.wram=8f44875e cpu.hram=7032d481 cpu.clocks=f300e33d s.apu=b3a873ca
+243 pcm=9879d48c s.regs=f610a359 cpu.wram=b346d072 cpu.clocks=38c6ee1c s.apu=5032f487
+244 pcm=09e426ac s.regs=fda7cec3 cpu.wram=fa403ddc cpu.hram=c96a472a cpu.clocks=c5ef7b97 s.apu=62517847
+245 pcm=699d6e43 s.regs=0b8ab457 cpu.wram=f9b67cb7 cpu.hram=e2150837 cpu.clocks=c723e50e s.apu=917b3bb4
+246 pcm=878d718e s.regs=175302f9 cpu.wram=12559349 cpu.hram=d452a841 cpu.clocks=09693fd7 s.apu=f0fa4aa3 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+247 pcm=c5ef6eb6 s.regs=1ce46f63 cpu.wram=95b08b99 cpu.hram=25e16c0a cpu.clocks=fa64aaa2 s.apu=1b04c819 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+248 pcm=1916a8a0 s.regs=f33f50f6 cpu.wram=2c976066 cpu.clocks=741459ba s.apu=65725dda
+249 pcm=d9b209fb s.regs=f8883d6c cpu.wram=6bf5bb5d cpu.clocks=58eddb7e s.apu=3833501d
+250 pcm=7d4571a0 s.regs=e4518bc2 cpu.wram=022cbe9d cpu.clocks=6cc486f9 s.apu=53d4f591
+251 pcm=dc934c3e s.regs=127cf156 cpu.wram=90b03a3c cpu.hram=cee032db cpu.clocks=77b91118 s.apu=6450e651
+252 pcm=204e3f56 s.regs=19cb9ccc cpu.wram=81fab386 cpu.hram=e59f7dc6 cpu.clocks=8f44ef10 s.apu=a2e71223
+253 pcm=da16bf23 s.regs=05122a62 cpu.wram=a49bbb51 cpu.hram=1a450449 cpu.clocks=79c4f03f s.apu=8ad5a69d cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+254 pcm=b2607bc3 s.regs=0ea547f8 cpu.wram=430ea018 cpu.hram=b649050a cpu.clocks=ae66c247 s.apu=2987f41f cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+255 pcm=7dba79a8 s.regs=e17e786d cpu.wram=40debb6b cpu.hram=c79ca29f cpu.clocks=30abd718 s.apu=a24eb25f
+256 pcm=6c96d4f3 s.regs=eac915f7 cpu.wram=857141b1 cpu.clocks=f09cece6 s.apu=3d331484
+257 pcm=cdff718f s.regs=f610a359 cpu.wram=8587c225 cpu.clocks=06d85443 s.apu=08067337
+258 pcm=82140887 s.regs=003dd9cd cpu.wram=1362e945 cpu.clocks=e79ef887 s.apu=8a2ae5fc
+259 pcm=1be59af5 s.regs=0b8ab457 cpu.wram=4dcadff7 cpu.hram=fa57ed43 cpu.clocks=d6629321 s.apu=112fd259 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+260 pcm=acad768a s.regs=175302f9 cpu.wram=c0cef220 cpu.hram=679268e6 cpu.clocks=d171602d s.apu=10a619ff cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+261 pcm=e52d4050 s.regs=d37a78ab cpu.wram=037c1223 cpu.hram=4f12f2a7 cpu.clocks=8d255ee7 s.apu=9d16aad6
+262 pcm=b1d0c5a7 s.regs=f33f50f6 cpu.wram=f78976a9 cpu.clocks=4a0ae3e5 s.apu=fe053201
+263 pcm=004d5dd5 s.regs=f8883d6c cpu.wram=d819d27d cpu.clocks=75d288bd s.apu=3c34756e
+264 pcm=daaf469a s.regs=6f82b5db cpu.wram=8c6bf203 cpu.hram=37dfe391 cpu.clocks=b98dbfaf s.apu=9fff6bcf
+265 pcm=2f53957c s.regs=127cf156 cpu.wram=4c949f7d cpu.hram=2ae70cfa cpu.clocks=3e6ab484 s.apu=eb7f6cc3 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+266 pcm=5581cd2a s.regs=19cb9ccc cpu.wram=d81e4332 cpu.hram=db54c8b1 cpu.clocks=d4d62889 s.apu=aa2ef50f cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+267 pcm=cb07105a s.regs=ca8c3daa cpu.wram=66877740 cpu.clocks=6e85ae44 s.apu=38ed94f1
+268 pcm=600cafd0 s.regs=c13b5030 cpu.wram=fc0e61ea cpu.clocks=9804ecc9 s.apu=e68e3afa
+269 pcm=6420635e s.regs=e17e786d cpu.wram=edef4c35 cpu.clocks=6eed7b02 s.apu=7d64b6b8
+270 pcm=9d8e416c s.regs=eac915f7 cpu.wram=550535f8 cpu.hram=b5ea907d cpu.clocks=93c4ee89 s.apu=e62a47a4
+271 pcm=5121b14d s.regs=7dc39d40 cpu.wram=a8c65cf0 cpu.hram=9e95df60 cpu.clocks=cabc7f9c s.apu=45385b40
+272 pcm=8c75fb0a s.regs=003dd9cd cpu.wram=86486b4c cpu.clocks=a0695de5 s.apu=49724dab
+273 pcm=3e3b6619 s.regs=0b8ab457 cpu.wram=ce0327e0 cpu.clocks=bb1e91b0 s.apu=489a2d59
+274 pcm=c6c6986f s.regs=d8cd1531 cpu.wram=96049d8b cpu.clocks=fb762c58 s.apu=01239e68
+275 pcm=9999cf39 s.regs=d37a78ab cpu.wram=1f5c7203 cpu.clocks=c4ae4700 s.apu=2774b93a
+276 pcm=af6746a2 s.regs=f33f50f6 cpu.wram=dc5e260b cpu.clocks=08292d04 s.apu=ae23dd4d
+277 pcm=1bd0f0bf s.regs=fbc150d7 cpu.wram=febbe9b2 cpu.clocks=a1d9fae1 s.apu=fb90ac8a
+278 pcm=e8f7b980 s.regs=6f82b5db cpu.wram=d77222a7 cpu.hram=f9689080 cpu.clocks=b01d4b61 s.apu=ad01387f
+279 pcm=2d9900b5 s.regs=127cf156 cpu.wram=2f64671c cpu.hram=d807cdc2 cpu.clocks=38becb2d s.apu=5cad31a7 cpu.af=0000 cpu.bc=0005 cpu.de=c157 cpu.hl=c278 cpu.sp=cfdf cpu.pc=03e0
+280 pcm=7735b91c s.regs=d6558b04 cpu.wram=02e0e871 cpu.hram=ee406db4 cpu.clocks=76f32b99 s.apu=65763859 cpu.af=1300 cpu.bc=0013 cpu.de=c269 cpu.hl=c169 cpu.pc=03de
+281 pcm=dbb379e9 s.regs=ca8c3daa cpu.wram=b34c604b cpu.clocks=7fc4d86b s.apu=1a46d6cb
+282 pcm=e8c517f9 s.regs=c13b5030 cpu.wram=8deb992c cpu.clocks=5c79d1c8 s.apu=9700fcbf
+283 pcm=7fd3c595 s.regs=e17e786d cpu.wram=ee27fbd7 cpu.clocks=7fac0d2d s.apu=0f0c1660
+284 pcm=ad6e8901 s.regs=e980784c cpu.wram=33b96423 cpu.clocks=cfedd3b0 s.apu=d3a16403
+285 s.regs=7dc39d40 cpu.wram=8ab7502c cpu.clocks=e337cc45 s.apu=043a7170
+286 s.regs=003dd9cd cpu.wram=745ca4ed cpu.clocks=4b8f0b1e s.apu=91a6d2f8
+287 s.regs=c414a39f cpu.wram=bb58a9d0 cpu.clocks=e300a985 s.apu=fcbb33d3
+288 s.regs=d8cd1531 cpu.wram=2953eaa9 cpu.clocks=28c6a4a4 s.apu=70ac0ae5
+289 s.regs=d37a78ab cpu.wram=44e35d06 cpu.clocks=d5ef312f s.apu=4ceccf0f
+290 s.regs=78ec6eef cpu.wram=d055fe25 cpu.clocks=509630b4 s.apu=ccb11d26
+291 s.regs=fbc150d7 cpu.wram=761b2f21 cpu.hram=26e785b1 cpu.clocks=b54ce74d s.apu=97231096 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.pc=03e1
+292 pcm=421ca601 s.regs=6f82b5db cpu.wram=4c3340d6 cpu.hram=5688a88a cpu.clocks=aaac5633 s.apu=d2cd04f0 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+293 pcm=72a36ae2 s.regs=dde2e69e cpu.wram=50899267 cpu.hram=7e0832cb cpu.clocks=4b4bdf72 s.apu=f6c89995
+294 pcm=18917064 s.regs=d6558b04 cpu.wram=d4d76130 cpu.clocks=63f3a7bb s.apu=61d4d921
+295 pcm=d91fa032 s.regs=ca8c3daa cpu.wram=244ff756 cpu.clocks=a835aa9a s.apu=92a714c3
+296 pcm=b9202e38 s.regs=08379c8e cpu.wram=3e7b5f91 cpu.clocks=d8011cc0 s.apu=addd0fe9
+297 pcm=f71322dd s.regs=6aad4674 cpu.wram=605e7907 cpu.hram=484f92bd cpu.clocks=1e14f89e s.apu=629e2c44 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+298 pcm=6f4682a2 s.regs=e980784c cpu.wram=fdb248ce cpu.hram=d807cdc2 cpu.clocks=2ef26449 s.apu=de9a9691 cpu.af=0000 cpu.bc=0005 cpu.de=c157 cpu.hl=c278 cpu.pc=03e0
+299 pcm=e776b931 s.regs=7dc39d40 cpu.wram=8c2cfe63 cpu.hram=057fe08e cpu.clocks=3f36d5c9 s.apu=4609c1a8 cpu.af=1300 cpu.bc=0013 cpu.de=c269 cpu.hl=c169 cpu.pc=03de
+300 pcm=ad6e8901 s.regs=cfa3ce05 cpu.wram=8eba5325 cpu.clocks=c76055f0 s.apu=55149daf
+301 s.regs=c414a39f cpu.wram=7e30be64 cpu.clocks=07576e0e s.apu=e5b62207
+302 pcm=b790436f s.regs=d8cd1531 cpu.wram=dcf6d33b cpu.hram=5c22253a cpu.clocks=f113d6ab s.apu=d9666bfe
+303 pcm=7d33b5a2 s.regs=1a76b415 cpu.wram=13f2de06 cpu.hram=775d6a27 cpu.clocks=84f30b72 s.apu=67aa4c4b
+304 pcm=916cad1b s.regs=78ec6eef cpu.wram=64dfe90a cpu.clocks=a3905933 s.apu=3e1a9268
+305 pcm=5343cbce s.regs=fbc150d7 cpu.wram=24b29e30 cpu.clocks=4836324f s.apu=bf057436
+306 pcm=6ac605b1 s.regs=a01ca213 cpu.wram=6f0c0fa1 cpu.clocks=f327ff88 s.apu=cee258f6
+307 pcm=4ee78f39 s.regs=dde2e69e cpu.wram=ab094441 cpu.clocks=bdc1610d s.apu=b9b1326e
+308 pcm=c8bc5f2a s.regs=d6558b04 cpu.wram=c5cffd42 cpu.hram=89bd2254 cpu.clocks=82190a55 s.apu=38e0be71
+309 pcm=ad6e8901 s.regs=415f03b3 cpu.wram=405c78f5 cpu.clocks=13008577 s.apu=4b65d261
+310 s.regs=08379c8e cpu.wram=907e4186 cpu.clocks=2f1e3331 s.apu=272b9126
+311 s.regs=6aad4674 cpu.wram=7a38a436 cpu.clocks=18c08737 s.apu=155421da
+312 s.regs=261e6f84 cpu.wram=9fc689ff cpu.clocks=4baa4e72 s.apu=65e21e58
+313 s.regs=b25d8a88 cpu.wram=5ec19618 cpu.clocks=54124377 s.apu=2f5ac5f0
+314 s.regs=cfa3ce05 cpu.wram=bf6e5dcd cpu.clocks=c46041da s.apu=a47672a0
+315 s.regs=c414a39f cpu.wram=3b0b55d7 cpu.clocks=3949d451 s.apu=a06d115b
+316 s.regs=531e2b28 cpu.wram=399df891 cpu.clocks=60314544 s.apu=6bda52bd
+317 s.regs=1a76b415 cpu.wram=34c02e49 cpu.hram=e10e2662 cpu.clocks=9e421620 s.apu=fe577727 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.pc=03e1
+318 pcm=7f7d502a s.regs=78ec6eef cpu.wram=39f970fe cpu.hram=9e79a7a9 cpu.clocks=515b1d41 s.apu=7693e92e cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+319 pcm=ef741cd3 s.regs=345f471f cpu.wram=e521593f cpu.hram=efac003c cpu.clocks=0231d404 s.apu=f5845bc6
+320 pcm=3217bc94 s.regs=a01ca213 cpu.wram=9ae7f272 cpu.clocks=25431cf7 s.apu=816b2e60
+321 pcm=111d9f5e s.regs=dde2e69e cpu.wram=45194354 cpu.clocks=8dfbdbac s.apu=75df4292
+322 pcm=c9067783 s.regs=d51ce6bf cpu.wram=eda3753c cpu.clocks=c7813e14 s.apu=56fbc6b9
+323 pcm=639b4b8c s.regs=415f03b3 cpu.wram=61aadcf2 cpu.hram=d9eba04a cpu.clocks=1a9071b9 s.apu=a9a7d0e3 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+324 pcm=0f986c1b s.regs=08379c8e cpu.wram=2bf2ab51 cpu.hram=28586401 cpu.clocks=a43c687e s.apu=45069239 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+325 pcm=299af413 s.regs=a53351bc cpu.wram=590cd8a4 cpu.clocks=04290e4a s.apu=69dd5eb9
+326 pcm=c5de09a1 s.regs=261e6f84 cpu.wram=b522749c cpu.clocks=e427b230 s.apu=93151c02
+327 pcm=5b1c20c1 s.regs=b25d8a88 cpu.wram=bcf03f4e cpu.clocks=32c696e0 s.apu=6ce94f64
+328 pcm=1b737038 s.regs=4470f01c cpu.wram=0ee7734e cpu.hram=47ff4de4 cpu.clocks=ddfc86a1 s.apu=1b842159
+329 pcm=7208b7cc s.regs=c75dce24 cpu.wram=82e4cb7c cpu.hram=6c8002f9 cpu.clocks=dbac6305 s.apu=2f1f76dd
+330 pcm=fbb130fc s.regs=531e2b28 cpu.wram=b600e3b7 cpu.hram=cc94eeca cpu.clocks=3ba382dd s.apu=7dcff3f4 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+331 pcm=5ee0ace0 s.regs=d5e8a3dd cpu.wram=73967921 cpu.hram=b3e36f01 cpu.clocks=9e52e657 s.apu=49c6b2bf cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+332 pcm=4dff519f s.regs=b7727927 cpu.wram=07bd93be cpu.hram=c236c894 cpu.clocks=62ed584c s.apu=deb1f311
+333 pcm=08d600bf s.regs=345f471f cpu.wram=b77426ee cpu.hram=17bde23a cpu.clocks=76fcdfed s.apu=6a51f961 cpu.af=0a00 cpu.bc=000a cpu.de=c152 cpu.hl=c272 cpu.sp=cfdf cpu.pc=03de
+334 pcm=0493cbbc s.regs=a01ca213 cpu.wram=bb06a230 cpu.hram=af3e07cc cpu.clocks=4867a21d s.apu=a75b81a1 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+335 pcm=fee34faf s.regs=5631d887 cpu.wram=598196f9 cpu.hram=deeba059 cpu.clocks=58b2e2fa s.apu=48d14b39
+336 pcm=05581532 s.regs=d51ce6bf cpu.wram=84a81119 cpu.hram=a64cbc73 cpu.clocks=49770ed8 s.apu=26feb159 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+337 pcm=54c74036 s.regs=415f03b3 cpu.wram=dacd99e7 cpu.hram=ab860fec cpu.clocks=723818ab s.apu=0385e7d0 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+338 pcm=1d0a726f s.regs=c7a98b46 cpu.wram=72c1077d cpu.hram=830695ad cpu.clocks=e4f3d2aa s.apu=6902e312
+339 pcm=ff12e027 s.regs=a53351bc cpu.wram=b7898de5 cpu.clocks=1e981318 s.apu=91ba8d16
+340 pcm=e6d56299 s.regs=261e6f84 cpu.wram=83e9c951 cpu.hram=cbc835de cpu.clocks=fb42c4e1 s.apu=e761a048
+341 pcm=0ae62a92 s.regs=34ab027d cpu.wram=ee5b297e cpu.hram=e0b77ac3 cpu.clocks=f559a8aa s.apu=6f9b39d0
+342 pcm=b8a793e9 s.regs=4470f01c cpu.wram=5ed0d451 cpu.hram=d6f0dab5 cpu.clocks=214b7e56 s.apu=578a9cc1 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+343 pcm=2480fcad s.regs=c75dce24 cpu.wram=c93730e5 cpu.hram=27431efe cpu.clocks=c11d7e57 s.apu=1f3c6d00 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+344 pcm=cd9cccc1 s.regs=9c803ce0 cpu.wram=7df5b879 cpu.hram=9d6f1db5 cpu.clocks=998681cd s.apu=31a3d296
+345 pcm=4e1ab4a7 s.regs=d5e8a3dd cpu.wram=65cfa473 cpu.hram=b61052a8 cpu.clocks=a04c5c08 s.apu=cea722e4
+346 pcm=2ab44653 s.regs=b7727927 cpu.wram=7af19410 cpu.clocks=643927e5 s.apu=3b584a3c
+347 pcm=45de8288 s.regs=bf8c7906 cpu.wram=e91c5b68 cpu.hram=2d2b3f6d cpu.clocks=d478f978 s.apu=80f43b00
+348 pcm=7df93b48 s.regs=26ea2ae6 cpu.wram=dd954dee cpu.hram=06547070 cpu.clocks=939dfeac s.apu=889b527e
+349 pcm=a589417f s.regs=5631d887 cpu.wram=6d200f00 cpu.hram=bce25a09 cpu.clocks=7f45eda6 s.apu=b50a8bc5 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+350 pcm=54405de6 s.regs=d51ce6bf cpu.wram=5659af1a cpu.hram=3f92d79f cpu.clocks=bbbc4aaa s.apu=044d7bbf cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+351 pcm=890e0b5e s.regs=8ec1147b cpu.wram=cefba537 cpu.hram=4e47700a cpu.clocks=1cc8e596 s.apu=8953d079
+352 pcm=51a31759 s.regs=c7a98b46 cpu.wram=7db36a4e cpu.clocks=fe42cff8 s.apu=3985f420
+353 pcm=1d0887dd s.regs=a53351bc cpu.wram=221d2eeb cpu.clocks=1708e7d6 s.apu=b6462104
+354 pcm=7294cdaa s.regs=adcd519d cpu.wram=a027fcc2 cpu.clocks=268809ad s.apu=9b717d55
+355 pcm=6862e4cf s.regs=34ab027d cpu.wram=0841a744 cpu.hram=391cc63f cpu.clocks=a86c9bd7 s.apu=f87f010d cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+356 pcm=3ea7b505 s.regs=4470f01c cpu.wram=3564f003 cpu.hram=3138c42b cpu.clocks=be8fb3f8 s.apu=5b873ffa cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+357 pcm=6cf9a117 s.regs=08c3d9ec cpu.wram=9892b144 cpu.hram=40ed63be cpu.clocks=f1801846 s.apu=04cfbf71
+358 pcm=4eb977ce s.regs=9c803ce0 cpu.wram=49a44af2 cpu.clocks=ee381543 s.apu=21fadaa2
+359 pcm=b42cf8db s.regs=d5e8a3dd cpu.wram=9f7e3392 cpu.clocks=f6890408 s.apu=073cd8c1
+360 pcm=01743fe7 s.regs=b43b149c cpu.wram=c53775c4 cpu.hram=f5f1f97e cpu.clocks=a19cb32a s.apu=b4436839
+361 pcm=562137d1 s.regs=bf8c7906 cpu.wram=6f870037 cpu.hram=e8c91615 cpu.clocks=8c99a186 s.apu=e63f2998 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+362 pcm=1e2f71f1 s.regs=26ea2ae6 cpu.wram=cdd51e94 cpu.hram=197ad25e cpu.clocks=d93dc457 s.apu=fa25c86b cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+363 pcm=b5f37748 s.regs=99afcf4f cpu.wram=b075ac50 cpu.clocks=729e99b9 s.apu=1818808c
+364 pcm=b7b5e3b6 s.regs=1a82f177 cpu.wram=0f3f25c6 cpu.clocks=97444e40 s.apu=c29740c7
+365 pcm=c1f4331a s.regs=8ec1147b cpu.wram=12a265b7 cpu.clocks=53bcb4ee s.apu=583242bc
+366 pcm=d255b2b0 s.regs=c7a98b46 cpu.wram=1cbc1b5e cpu.hram=873becc1 cpu.clocks=8c2830f5 s.apu=1d0c525f
+367 pcm=a70c0ed8 s.regs=a67a3c07 cpu.wram=7a0d6308 cpu.hram=ac44a3dc cpu.clocks=cb806190 s.apu=5d101db8
+368 pcm=6553be78 s.regs=adcd519d cpu.wram=aa7094a1 cpu.hram=16f289a5 cpu.clocks=c762a443 s.apu=49b569df cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+369 pcm=c561c35e s.regs=34ab027d cpu.wram=53cad5df cpu.hram=95820433 cpu.clocks=9d824af5 s.apu=f4044173 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+370 pcm=c52778d3 s.regs=8beee7d4 cpu.wram=ef19b20c cpu.hram=e457a3a6 cpu.clocks=cc1a2c3e s.apu=2ff39111
+371 pcm=9ab9a0b1 s.regs=08c3d9ec cpu.wram=19d9236a cpu.clocks=eb310514 s.apu=e7f356db
+372 pcm=4621388e s.regs=9c803ce0 cpu.wram=84669176 cpu.clocks=faf5b494 s.apu=c035e5ad
+373 pcm=bc3c9c38 s.regs=5e3b9dc4 cpu.wram=03a69c82 cpu.clocks=62e3e795 s.apu=990cc943
+374 pcm=30f006cc s.regs=b43b149c cpu.wram=8cb174ef cpu.hram=b5ed4c30 cpu.clocks=5357f758 s.apu=1a52fcbc cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+375 pcm=641f4c1b s.regs=bf8c7906 cpu.wram=31ecff5d cpu.hram=fee8a202 cpu.clocks=9360cca6 s.apu=a583ce8d cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d
+376 pcm=e342ae6f s.regs=e9743d2e cpu.wram=9bf1fbb3 cpu.hram=7d982f94 cpu.clocks=b21952e9 s.apu=a9588437 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+377 pcm=ac9e531a s.regs=99afcf4f cpu.wram=dd3085cb cpu.hram=0c4d8801 cpu.clocks=49544865 s.apu=23f1f84c
+378 pcm=754904a2 s.regs=1a82f177 cpu.wram=323b2351 cpu.clocks=919031e9 s.apu=9627a49b
+379 pcm=d03acd53 s.regs=47cdd8c5 cpu.wram=907c6db2 cpu.hram=f5f1f97e cpu.clocks=f2a6f31e s.apu=7270d2b7
+380 pcm=25d3e974 s.regs=4c7ab55f cpu.wram=4a578701 cpu.hram=de8eb663 cpu.clocks=0427b193 s.apu=c6afa868
+381 pcm=45dfb39d s.regs=a67a3c07 cpu.wram=0e03e51e cpu.hram=e8c91615 cpu.clocks=e7dfb9ca s.apu=e85bb6f0 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+382 pcm=b315e31b s.regs=adcd519d cpu.wram=d9a5dffe cpu.hram=197ad25e cpu.clocks=35a9e031 s.apu=95f9f4b4 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+383 pcm=56e8578c s.regs=fb3515b5 cpu.wram=da75c48d cpu.clocks=c12892da s.apu=c83d640b
+384 pcm=55ff26bb s.regs=8beee7d4 cpu.wram=5269fe04 cpu.clocks=8bed895c s.apu=93a7df62
+385 pcm=17c4fb52 s.regs=08c3d9ec cpu.wram=286b6990 cpu.hram=873becc1 cpu.clocks=8dbd6cf8 s.apu=fca3ea94
+386 pcm=c5a3d693 s.regs=558cf05e cpu.wram=770bce3c cpu.hram=ac44a3dc cpu.clocks=14b0952a s.apu=8cf30fcc
+387 pcm=d683edde s.regs=5e3b9dc4 cpu.wram=c915c7a1 cpu.hram=c379a30b cpu.clocks=2098950f s.apu=fc58a8c3 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+388 pcm=807fcdb3 s.regs=b43b149c cpu.wram=64492b7a cpu.hram=d34b92cb cpu.clocks=dda1c794 s.apu=28ef5a12 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+389 pcm=8e3d7e38 s.regs=70126ece cpu.wram=c9bf6a3d cpu.hram=a29e355e cpu.clocks=8a5d2e58 s.apu=c1611c37
+390 pcm=07a14406 s.regs=e9743d2e cpu.wram=d24b57c1 cpu.clocks=c86c420f s.apu=642f5cbb
+391 pcm=454afcbf s.regs=99afcf4f cpu.wram=04912ea1 cpu.clocks=0ea3ed07 s.apu=ab3d508a
+392 pcm=10155523 s.regs=9151cf6e cpu.wram=34256227 cpu.clocks=410d633c s.apu=e0b36d4f
+393 pcm=437964f0 s.regs=47cdd8c5 cpu.wram=aa17acde cpu.hram=f324dac8 cpu.clocks=bea13d01 s.apu=49544e1e cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+394 pcm=dc4b9b01 s.regs=4c7ab55f cpu.wram=76b6452a cpu.hram=fd4d670c cpu.clocks=9d1c34a2 s.apu=f1297919 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d
+395 pcm=c81f2094 s.regs=69e42bcf cpu.wram=597db62e cpu.hram=5141664f cpu.clocks=fee25b34 s.apu=2deae4c1 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+396 pcm=433c7133 s.regs=62534655 cpu.wram=82f5f9de cpu.hram=2094c1da cpu.clocks=061fa53c s.apu=3f33c676
+397 pcm=ad7c948c s.regs=fb3515b5 cpu.wram=7cdb79d0 cpu.clocks=9aba5543 s.apu=5c4acbd8
+398 pcm=a2182272 s.regs=8beee7d4 cpu.wram=bc167d92 cpu.hram=3c8fa9b3 cpu.clocks=827d7d92 s.apu=33b20a37
+399 pcm=5e25a201 s.regs=8310e7f5 cpu.wram=11c666cd cpu.hram=17f0e6ae cpu.clocks=05b2ed9e s.apu=b6a4c80a
+400 pcm=1d90f38b s.regs=558cf05e cpu.wram=600c53ce cpu.hram=21b746d8 cpu.clocks=c7001dd6 s.apu=dc8eb9d8 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+401 pcm=1256ee09 s.regs=5e3b9dc4 cpu.wram=d61247fb cpu.hram=d0048293 cpu.clocks=1576442d s.apu=8c91ed5d cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+402 pcm=c7fec701 s.regs=7ba50354 cpu.wram=6ac12028 cpu.clocks=aae033d1 s.apu=4df5a408
+403 pcm=45182151 s.regs=70126ece cpu.wram=d1b2711d cpu.clocks=95385889 s.apu=b19a97d7
+404 pcm=58bde9a2 s.regs=e9743d2e cpu.wram=b0507d19 cpu.hram=5fd3a51d cpu.clocks=d2dd5f5d s.apu=31627d9e
+405 pcm=3ca3978a s.regs=9ae6a2f4 cpu.wram=fe15fc21 cpu.hram=74acea00 cpu.clocks=9ec335e2 s.apu=240635a0
+406 pcm=bdfc950b s.regs=9151cf6e cpu.wram=065201a2 cpu.clocks=7f13d963 s.apu=eddb31bd
+407 pcm=5987d6c1 s.regs=47cdd8c5 cpu.wram=31084853 cpu.hram=ce1ac079 cpu.clocks=bda1292b s.apu=6122bb7d cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+408 pcm=3a00fe42 s.regs=83e4a297 cpu.wram=73133c95 cpu.hram=98476cb8 cpu.clocks=3aed5c31 s.apu=a2e4dfb1 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+409 pcm=c2c6dbe6 s.regs=69e42bcf cpu.wram=ff1084a7 cpu.hram=e992cb2d cpu.clocks=ce805dee s.apu=6c2bb598
+410 pcm=6f0e375d s.regs=62534655 cpu.wram=101b223d cpu.clocks=00cbda95 s.apu=f0381742
+411 pcm=b63663e2 s.regs=70e62bac cpu.wram=d8a1660e cpu.clocks=1761bfa6 s.apu=b0f13f57
+412 pcm=f0ab9034 s.regs=88a78a6f cpu.wram=1574e568 cpu.hram=8e6f84cd cpu.clocks=1755d505 s.apu=19e2cece
+413 pcm=9d4e877d s.regs=8310e7f5 cpu.wram=7a196b46 cpu.hram=d45984f1 cpu.clocks=eb9cf52d s.apu=58ca7e9c cpu.af=9600 cpu.bc=001b cpu.de=c142 cpu.hl=c262 cpu.sp=cfdf cpu.pc=03e1
+414 pcm=68be9dc2 s.regs=558cf05e cpu.wram=6634a947 cpu.hram=a7851656 cpu.clocks=d20091f4 s.apu=7bc4fffb cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+415 pcm=5b423669 s.regs=91a58a0c cpu.wram=51350605 cpu.hram=8f058c17 cpu.clocks=9c4d7140 s.apu=76f9f331
+416 pcm=f099b622 s.regs=7ba50354 cpu.wram=871caa59 cpu.clocks=59e65a56 s.apu=7bd8e203
+417 pcm=3ee89464 s.regs=70126ece cpu.wram=c6db31ea cpu.hram=6e429896 cpu.clocks=4ced2a86 s.apu=7df1accb
+418 pcm=f358b179 s.regs=62a70337 cpu.wram=c0d7af5c cpu.hram=453dd78b cpu.clocks=a4a81f13 s.apu=985911f6
+419 pcm=04661ede s.regs=9ae6a2f4 cpu.wram=03d616d6 cpu.hram=737a77fd cpu.clocks=68498b9d s.apu=6d3edbfd cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+420 pcm=5914e7bc s.regs=9151cf6e cpu.wram=d718bdb1 cpu.hram=82c9b3b6 cpu.clocks=9b441ee8 s.apu=9756c12f cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+421 pcm=e80fcd55 s.regs=8853cf0d cpu.wram=14aa5db2 cpu.clocks=1e11bbb5 s.apu=47e671f3
+422 pcm=e87da177 s.regs=83e4a297 cpu.wram=672e3f21 cpu.clocks=e6ec45bd s.apu=13e3aa5c
+423 pcm=dcf2d333 s.regs=69e42bcf cpu.wram=48be9bf5 cpu.clocks=33fa88ec s.apu=3d33edfe
+424 pcm=7ce114ac s.regs=7b514636 cpu.wram=e0e93f06 cpu.hram=0a3d64d6 cpu.clocks=dbbfbd79 s.apu=76d990af
+425 pcm=fb1b294b s.regs=70e62bac cpu.wram=33b24005 cpu.hram=21422bcb cpu.clocks=ceb4cda9 s.apu=aaa525e2
+426 pcm=f5bf56c8 s.regs=88a78a6f cpu.wram=52f948dc cpu.clocks=f39e097f s.apu=06b431bb
+427 pcm=b5fe35ad s.regs=4c8ef03d cpu.wram=f7833a02 cpu.clocks=b8078248 s.apu=81ddaec6
+428 pcm=869db749 s.regs=9a12e796 cpu.wram=56606b50 cpu.clocks=8eaa49db s.apu=71cda3d5
+429 pcm=a4b30265 s.regs=91a58a0c cpu.wram=4781468f cpu.clocks=9a990ee9 s.apu=19466ece
+430 pcm=18ed9d50 s.regs=7ba50354 cpu.wram=b3a03798 cpu.clocks=67f8e009 s.apu=d64b4247
+431 pcm=d90ed353 s.regs=69106ead cpu.wram=ca55120f cpu.clocks=7052853a s.apu=b7f80220
+432 pcm=156a0614 s.regs=62a70337 cpu.wram=6aae5e37 cpu.hram=46bf642b cpu.clocks=be190241 s.apu=1b73f2d5
+433 pcm=dcc72288 s.regs=9ae6a2f4 cpu.wram=ac79fde5 cpu.hram=02e90621 cpu.clocks=5873313c s.apu=d0335739
+434 pcm=34b02578 s.regs=5ecfd8a6 cpu.wram=cf140076 cpu.clocks=ec05eaad s.apu=24ff31a5
+435 pcm=9f3730d3 s.regs=8853cf0d cpu.wram=36773ffb cpu.hram=34aea657 cpu.clocks=e6563ae8 s.apu=2e33dc8b cpu.af=3e00 cpu.bc=001b cpu.de=c261 cpu.hl=c162 cpu.sp=cfdf cpu.pc=03e0
+436 pcm=07c22b0e s.regs=83e4a297 cpu.wram=c8ca9deb cpu.hram=8c51fdf7 cpu.clocks=fc5d58ef s.apu=a3770b56 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+437 pcm=045db6e5 s.regs=e23715d6 cpu.wram=6e191ecd cpu.clocks=a24400f2 s.apu=70dc9eaa
+438 pcm=ccfab610 s.regs=7b514636 cpu.wram=78fc1f7b cpu.clocks=e5a10726 s.apu=c6cdb657
+439 pcm=37ce3000 s.regs=70e62bac cpu.wram=9ec6da0c cpu.clocks=da796c7e s.apu=726a4bf1
+440 pcm=958364bd s.regs=47399da7 cpu.wram=ae0f2d4c cpu.clocks=98ba9fc1 s.apu=b67153b8
+441 pcm=14f66731 s.regs=4c8ef03d cpu.wram=7d54524f cpu.clocks=83cd5394 s.apu=1fcffdfe
+442 pcm=bf2fdedd s.regs=9a12e796 cpu.wram=a90b0125 cpu.clocks=887e3672 s.apu=015548d8
+443 pcm=16a773ed s.regs=92ece7b7 cpu.wram=0428c4bc cpu.clocks=383fe8ef s.apu=0b23243a
+444 pcm=ed640374 s.regs=f0763d4d cpu.wram=a5c69db5 cpu.clocks=b765b2dc s.apu=25ada062
+445 pcm=77a61013 s.regs=69106ead cpu.wram=31a3d8ed cpu.hram=22838a27 cpu.clocks=049f8ed3 s.apu=2fc34026 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+446 pcm=3a3a7659 s.regs=62a70337 cpu.wram=5ce1ddde cpu.hram=d0255f26 cpu.clocks=d33dbcab s.apu=00da9c02 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+447 pcm=04f78197 s.regs=5578b53c cpu.wram=2514f849 cpu.hram=f8a5c567 cpu.clocks=6e111fb2 s.apu=3d87ccc5
+448 pcm=20dd304a s.regs=5ecfd8a6 cpu.wram=f33d5415 cpu.clocks=ae26244c s.apu=21bcc1da
+449 pcm=e10753ff s.regs=8853cf0d cpu.wram=c9f27395 cpu.clocks=7ed5b601 s.apu=69140164
+450 pcm=0459afdb s.regs=80adcf2c cpu.wram=aa9f8e06 cpu.clocks=317b383a s.apu=91d340d2
+451 pcm=677b6e76 s.regs=e23715d6 cpu.wram=16c53276 cpu.hram=995e5e53 cpu.clocks=ee43ceed s.apu=d3b637dc cpu.af=0000 cpu.bc=0005 cpu.de=c157 cpu.hl=c278 cpu.sp=cfdf cpu.pc=03e0
+452 pcm=53d37d20 s.regs=7b514636 cpu.wram=2fb14e92 cpu.hram=23db3cff cpu.clocks=6b5737ea s.apu=944e3e4f cpu.af=1300 cpu.bc=0013 cpu.de=c269 cpu.hl=c169 cpu.pc=03de
+453 pcm=ad6e8901 s.regs=bf783c64 cpu.wram=104b9ab2 cpu.clocks=df21ec7b s.apu=b38560dc
+454 s.regs=47399da7 cpu.wram=1f619173 cpu.clocks=394bdf06 s.apu=76891f17
+455 s.regs=4c8ef03d cpu.wram=5c008098 cpu.clocks=f700587d s.apu=e340ff63
+456 pcm=01c39333 s.regs=11c1d98f cpu.wram=74121725 cpu.hram=40eee550 cpu.clocks=94369a8a s.apu=5cff41ed
+457 pcm=b512b973 s.regs=92ece7b7 cpu.wram=0f7c5955 cpu.hram=6b91aa4d cpu.clocks=743826f0 s.apu=215a8b1a
+458 pcm=b44bdfde s.regs=f0763d4d cpu.wram=dbe971de cpu.clocks=7d643358 s.apu=6d7db772
+459 pcm=b065d414 s.regs=69106ead cpu.wram=51f66b82 cpu.clocks=3f555f0f s.apu=5858fdb7
+460 pcm=749cb448 s.regs=ad3914ff cpu.wram=8c68f476 cpu.clocks=74ccd438 s.apu=4d2f3c94
+461 pcm=40138ef4 s.regs=5578b53c cpu.wram=c68b48a0 cpu.clocks=49e610ee s.apu=de55561c
+462 pcm=fe73260c s.regs=5ecfd8a6 cpu.wram=f96a96b8 cpu.hram=6f530e31 cpu.clocks=5ced603e s.apu=6b879b6b
+463 pcm=ad6e8901 s.regs=0380f114 cpu.wram=8c07ca12 cpu.clocks=c034f26f s.apu=98b49c16
+464 s.regs=80adcf2c cpu.wram=e2a9a1a5 cpu.hram=92ffe6df cpu.clocks=e71fdb45 s.apu=7f6b42af cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.pc=03e1
+465 pcm=a6707a33 s.regs=e23715d6 cpu.wram=93852a00 cpu.hram=4a8baca4 cpu.clocks=c2800d46 s.apu=9c2874c9 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+466 pcm=8f270ec0 s.regs=b4cf51fe cpu.wram=f05e7f61 cpu.hram=3b5e0b31 cpu.clocks=d0c33d82 s.apu=66454d0f
+467 pcm=01aba40d s.regs=bf783c64 cpu.wram=bcf7bf90 cpu.clocks=ef1b56da s.apu=fef4472b
+468 pcm=134cc370 s.regs=47399da7 cpu.wram=fe403f3e cpu.clocks=ef2f3c79 s.apu=f7753a27
+469 pcm=1bfe6055 s.regs=85823c83 cpu.wram=47df2fc2 cpu.clocks=7945d3fd s.apu=49843870
+470 pcm=808c3c03 s.regs=11c1d98f cpu.wram=a99ad98f cpu.hram=0d19ab47 cpu.clocks=aa2820d5 s.apu=93b371f6 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+471 pcm=35c6fd8b s.regs=92ece7b7 cpu.wram=be972669 cpu.hram=5cbe833f cpu.clocks=773832da s.apu=23763ac5 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d
+472 pcm=404c8d15 s.regs=3fe82a85 cpu.wram=51991bcb cpu.hram=4a23aa78 cpu.clocks=ed1b155a s.apu=911615c0 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+473 pcm=10a254fb s.regs=a68e7965 cpu.wram=67f3f26e cpu.hram=3bf60ded cpu.clocks=61147094 s.apu=cb27bca6
+474 pcm=346c5c14 s.regs=ad3914ff cpu.wram=57f06646 cpu.clocks=a1234b6a s.apu=5b62b9d8
+475 pcm=d4111dd4 s.regs=deab8b25 cpu.wram=3ce59afc cpu.hram=34fc9b7c cpu.clocks=f48c28ad s.apu=308f6271
+476 pcm=b135a0a7 s.regs=97c31418 cpu.wram=e6ce704f cpu.hram=1f83d461 cpu.clocks=2b18acb6 s.apu=64cbaa73
+477 pcm=890470c9 s.regs=0380f114 cpu.wram=9c10b397 cpu.hram=29c47417 cpu.clocks=c0bf9a68 s.apu=ee7a697c cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+478 pcm=392289e4 s.regs=80adcf2c cpu.wram=6edf6e1c cpu.hram=d877b05c cpu.clocks=0a3a81e1 s.apu=e1ec53b2 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+479 pcm=89292898 s.regs=2da9021e cpu.wram=6d0f756f cpu.clocks=b39eeead s.apu=ea22434f
+480 pcm=a2849fb8 s.regs=b4cf51fe cpu.wram=e5134fe6 cpu.clocks=c965470c s.apu=7a682a4d
+481 pcm=9d951748 s.regs=bf783c64 cpu.wram=b4b44dc0 cpu.hram=89770178 cpu.clocks=cb3f99d0 s.apu=03b2612d
+482 pcm=715df444 s.regs=cceaa3be cpu.wram=ebd4ea6c cpu.hram=a2084e65 cpu.clocks=64abc132 s.apu=117a2c25
+483 pcm=84e5a08a s.regs=85823c83 cpu.wram=204ecad6 cpu.hram=bc682c53 cpu.clocks=723ed087 s.apu=2395b861 cpu.af=0000 cpu.bc=0005 cpu.de=c157 cpu.hl=c278 cpu.sp=cfdf cpu.pc=03e0
+484 pcm=c6426287 s.regs=11c1d98f cpu.wram=15bf40d7 cpu.hram=8a2f8c25 cpu.clocks=a4dff457 s.apu=89a158ab cpu.af=1300 cpu.bc=0013 cpu.de=c269 cpu.hl=c169 cpu.pc=03de
+485 pcm=131e8c47 s.regs=5d72f07f cpu.wram=4f24f7d2 cpu.clocks=0626d131 s.apu=eec0a745
+486 pcm=d9381187 s.regs=3fe82a85 cpu.wram=256f9f36 cpu.clocks=05ea247d s.apu=0cace78f
+487 pcm=56ac28b5 s.regs=a68e7965 cpu.wram=fa1399d8 cpu.clocks=7f118ddc s.apu=b1b052d0
+488 pcm=78e948b6 s.regs=ae707944 cpu.wram=2e86dc00 cpu.clocks=f8de1dd0 s.apu=f194c15c
+489 pcm=f1cbc76d s.regs=deab8b25 cpu.wram=4216fba5 cpu.hram=edd2c3c5 cpu.clocks=e0193501 s.apu=fff60de0
+490 pcm=4d582da6 s.regs=97c31418 cpu.wram=74e19e1f cpu.hram=0adced61 cpu.clocks=1132c8c9 s.apu=056e8910 cpu.af=3000 cpu.bc=0018 cpu.de=c144 cpu.hl=c264 cpu.pc=03e2
+491 pcm=6ae1cf84 s.regs=cc1ee6dc cpu.wram=b5c9f754 cpu.hram=1b6f4d16 cpu.clocks=8ab87c23 s.apu=37883aa2 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+492 pcm=336f0288 s.regs=4f33d8e4 cpu.wram=4b822798 cpu.hram=33efd757 cpu.clocks=611e175f s.apu=ef7c564a
+493 pcm=6d09774d s.regs=2da9021e cpu.wram=b9d0ca38 cpu.clocks=b09efa87 s.apu=b6b658d4
+494 pcm=aaf08991 s.regs=b4cf51fe cpu.wram=8eb1dfea cpu.hram=f8049fcf cpu.clocks=f77bfd53 s.apu=683060b3
+495 pcm=437aed2e s.regs=bc3151df cpu.wram=027a847c cpu.clocks=473a23ce s.apu=05301e91
+496 pcm=c7b0c232 s.regs=cceaa3be cpu.wram=21884fe4 cpu.hram=ce433fb9 cpu.clocks=b2cf224d s.apu=7530fd1b cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+497 pcm=d1bb50bb s.regs=85823c83 cpu.wram=369ada44 cpu.hram=3ff0fbf2 cpu.clocks=42046a26 s.apu=b68b85eb cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+498 pcm=ea4ee00d s.regs=de5fce47 cpu.wram=419e766c cpu.clocks=1f4bfe3f s.apu=b2eb7521
+499 pcm=985d07fb s.regs=5d72f07f cpu.wram=b9ceab7a cpu.clocks=3db4bc96 s.apu=cc62ff46
+500 pcm=cf1fbc34 s.regs=3fe82a85 cpu.wram=8eee96e0 cpu.hram=afea8d92 cpu.clocks=d65aac81 s.apu=67fe622e
+501 pcm=b34db7fa s.regs=2d5d477c cpu.wram=aeefb69c cpu.hram=8495c28f cpu.clocks=d841c0ca s.apu=48ee0e17
+502 pcm=1dc1ed32 s.regs=ae707944 cpu.wram=736bd423 cpu.clocks=3d9b1733 s.apu=f1c5e147
+503 pcm=c20b91a9 s.regs=deab8b25 cpu.wram=8d2ded22 cpu.clocks=88b15c13 s.apu=3988e2a0
+504 pcm=b511b56d s.regs=585d03d0 cpu.wram=3b36b938 cpu.clocks=1e7a9612 s.apu=1c4273d5
+505 pcm=d61dfba9 s.regs=cc1ee6dc cpu.wram=1866e2ca cpu.clocks=e9e07e4c s.apu=f125ca3d
+506 pcm=4db0cabc s.regs=4f33d8e4 cpu.wram=0758d2a9 cpu.clocks=34f06c43 s.apu=fd41dfa1
+507 pcm=8bf9d860 s.regs=ab5f8aeb cpu.wram=2feefeec cpu.clocks=36221e06 s.apu=971d3eb9
+508 pcm=bd408a50 s.regs=3f1c6fe7 cpu.wram=0c9981bf cpu.hram=e3688d6f cpu.clocks=27e6af86 s.apu=c18caa4c
+509 pcm=c869cc74 s.regs=bc3151df cpu.wram=87930a18 cpu.hram=edae168c cpu.clocks=c3dccddc s.apu=3bb6249b cpu.sp=cfe3 cpu.pc=067d
+510 pcm=6a57d202 s.regs=cceaa3be cpu.wram=a27dc036 cpu.hram=6557248a cpu.clocks=c8ba32ab s.apu=b023829f cpu.af=1300 cpu.bc=0013 cpu.de=c269 cpu.hl=c169 cpu.sp=cfdf cpu.pc=03de
+511 pcm=51c06dc3 s.regs=4a1c2b4b cpu.wram=3cc91a1f cpu.hram=3c02195e cpu.clocks=475cea23 s.apu=0d9d83c2
+512 pcm=49830bdc s.regs=de5fce47 cpu.wram=d8256cc5 cpu.clocks=91bdcef3 s.apu=f06c7f2c
+513 pcm=d33ce683 s.regs=5d72f07f cpu.wram=2ec3a469 cpu.clocks=71b37289 s.apu=c36cc614
+514 pcm=a92f793b s.regs=b91ea270 cpu.wram=71a2ccb1 cpu.clocks=8056d4d6 s.apu=adc1985d
+515 pcm=41a85627 s.regs=2d5d477c cpu.wram=27f7db98 cpu.clocks=91926556 s.apu=cee3517d
+516 pcm=5a48117d s.regs=ae707944 cpu.wram=f4fc94bd cpu.clocks=b6b94c7c s.apu=293c8fc4
+517 pcm=f5424410 s.regs=11359ced cpu.wram=a542e1d9 cpu.clocks=e7212ab7 s.apu=3dcc6e91
+518 pcm=59045402 s.regs=585d03d0 cpu.wram=8fab7524 cpu.clocks=ecb1d260 s.apu=e1440d7a
+519 pcm=dfe765c5 s.regs=cc1ee6dc cpu.wram=063e0b11 cpu.clocks=c5bfa616 s.apu=90279dd6
+520 pcm=f09e99bd s.regs=c4e0e6fd cpu.wram=8cf48e3c cpu.hram=98d45111 cpu.clocks=702a1308 s.apu=ab808110
+521 pcm=692a64a9 s.regs=ab5f8aeb cpu.wram=12ab56ea cpu.clocks=291fd4ac s.apu=8856973c
+522 pcm=a021b5c9 s.regs=3f1c6fe7 cpu.wram=aba0e0a4 cpu.clocks=ede72e02 s.apu=dbf25d7a
+523 pcm=cb4b339a s.regs=bc3151df cpu.wram=bd283c25 cpu.hram=dbeb1e33 cpu.clocks=083df9fb s.apu=78916268
+524 pcm=7e97c3f6 s.regs=0374b476 cpu.wram=9a7d0e5f cpu.hram=52f5b7c4 cpu.clocks=a39ea415 s.apu=94a54d36
+525 pcm=a0518888 s.regs=4a1c2b4b cpu.wram=668b8eb0 cpu.clocks=44c0e5f8 s.apu=5fd9ec6d
+526 pcm=72adccce s.regs=de5fce47 cpu.wram=1c7a5264 cpu.clocks=afa374ac s.apu=c360607b
+527 pcm=621e4fdf s.regs=d6a1ce66 cpu.wram=f2651f90 cpu.clocks=e00dfa97 s.apu=89f62fbc
+528 pcm=5ce359a7 s.regs=b91ea270 cpu.wram=f6dd73f3 cpu.hram=e10b02bf cpu.clocks=949b7501 s.apu=96dd9629 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.pc=03e1
+529 pcm=3235595a s.regs=2d5d477c cpu.wram=945a7b5d cpu.hram=1bafb384 cpu.clocks=a47cb474 s.apu=781972d0 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+530 pcm=0885c81c s.regs=61ee6e8c cpu.wram=e35ed775 cpu.hram=332f29c5 cpu.clocks=08f92d97 s.apu=f1e905dc
+531 pcm=c3528237 s.regs=11359ced cpu.wram=f19c2bd8 cpu.hram=a3c8509d cpu.clocks=29147513 s.apu=85d9be43 cpu.af=aa00 cpu.bc=001a cpu.de=c142 cpu.hl=c262 cpu.sp=cfdf cpu.pc=03e2
+532 pcm=11450909 s.regs=585d03d0 cpu.wram=53c58a6b cpu.hram=28e28b1a cpu.clocks=0d5b7f8e s.apu=b5fd7732 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+533 pcm=bb267e8d s.regs=cf578b67 cpu.wram=4f7f58da cpu.hram=59372c8f cpu.clocks=98030aa1 s.apu=80792ed4
+534 pcm=95d9129d s.regs=c4e0e6fd cpu.wram=cb21ab8d cpu.clocks=60fef4a9 s.apu=208a947e
+535 pcm=9128a5de s.regs=ab5f8aeb cpu.wram=2112d8a2 cpu.clocks=fb3acdde s.apu=da25be2f
+536 pcm=e6189f7a s.regs=f082782f cpu.wram=98839baf cpu.clocks=a3a13244 s.apu=27ad4c32
+537 pcm=4b31b47a s.regs=73af4617 cpu.wram=7e4229f9 cpu.hram=6f708cf9 cpu.clocks=84d2a715 s.apu=77f57f82 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+538 pcm=1304cdfd s.regs=0374b476 cpu.wram=addaa32f cpu.hram=9ec348b2 cpu.clocks=8b808642 s.apu=e83c6dde cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+539 pcm=ccf28cd2 s.regs=c1cf1552 cpu.wram=7a229cc1 cpu.hram=39777b8b cpu.clocks=045b60be s.apu=9f366037
+540 pcm=e60bbb9e s.regs=dd16a3fc cpu.wram=85cae94e cpu.hram=12083496 cpu.clocks=08b8f8cf s.apu=ba04d11a
+541 pcm=3e135473 s.regs=d6a1ce66 cpu.wram=445efc07 cpu.clocks=3228e3e5 s.apu=a8272be4
+542 pcm=339d56fb s.regs=b91ea270 cpu.wram=8a70f02e cpu.hram=89335953 cpu.clocks=819bf923 s.apu=1092942d
+543 pcm=90bc5485 s.regs=e2c350b4 cpu.wram=77b39926 cpu.hram=a24c164e cpu.clocks=26ef561f s.apu=3cc07d69
+544 pcm=eb55b068 s.regs=61ee6e8c cpu.wram=ec29f529 cpu.clocks=f583f895 s.apu=a1272433
+545 pcm=84efc43f s.regs=11359ced cpu.wram=17743cc1 cpu.clocks=0ecee219 s.apu=a446ffdc
+546 pcm=8731cee3 s.regs=d38e3dc9 cpu.wram=4f7386aa cpu.clocks=7efa5443 s.apu=668e7b48
+547 pcm=3839b2b5 s.regs=cf578b67 cpu.wram=c7c189df cpu.hram=085cc5e2 cpu.clocks=b53c5962 s.apu=7498d5de
+548 pcm=8df923ba s.regs=c4e0e6fd cpu.wram=db5b3c4f cpu.hram=fddb6eb4 cpu.clocks=7a4fe9fb s.apu=550f8d32
+549 pcm=2988cc58 s.regs=64c19d23 cpu.wram=f9bef3f6 cpu.hram=a48e5360 cpu.clocks=89af5218 s.apu=f2087558
+550 pcm=2a756d5f s.regs=f082782f cpu.wram=d07738e3 cpu.hram=c3731c80 cpu.clocks=9dbf881b s.apu=b0bedad4
+551 pcm=eba85ac9 s.regs=73af4617 cpu.wram=9a86ff12 cpu.clocks=bf40cab2 s.apu=13e56943
+552 pcm=9b217ccb s.regs=ca7878c8 cpu.wram=5fba6567 cpu.clocks=24e67d37 s.apu=4537fbeb
+553 pcm=3d2eda76 s.regs=c1cf1552 cpu.wram=5cae6a4e cpu.hram=f534bcf6 cpu.clocks=e0e598e9 s.apu=73c6cf15 cpu.af=5200 cpu.bc=001b cpu.de=c261 cpu.hl=c162 cpu.sp=cfdf cpu.pc=03e0
+554 pcm=db603a56 s.regs=dd16a3fc cpu.wram=43a31b68 cpu.hram=4dcbe756 cpu.clocks=0e6c8766 s.apu=8f4d24d8 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+555 pcm=4ec4177d s.regs=193fd9ae cpu.wram=f68c1f11 cpu.clocks=402167d2 s.apu=f42a8937
+556 pcm=ede5dd2f s.regs=7680b5b8 cpu.wram=6c0509bb cpu.clocks=ef6b041e s.apu=594491cc
+557 pcm=e98ec6d4 s.regs=e2c350b4 cpu.wram=643b7d51 cpu.clocks=203b29b6 s.apu=89738189
+558 pcm=efd85a24 s.regs=61ee6e8c cpu.wram=66e6fe16 cpu.clocks=c5e1fe4f s.apu=d2e18c39
+559 pcm=97e3e550 s.regs=d8395053 cpu.wram=9b25971e cpu.clocks=a1a8196c s.apu=54be838b
+560 pcm=6998146b s.regs=d38e3dc9 cpu.wram=2eca078d cpu.hram=385421cb cpu.clocks=ad4adcbf s.apu=9008fec3 cpu.af=0100 cpu.bc=0010 cpu.de=c14d cpu.hl=c26d cpu.sp=cfdf cpu.pc=03e1
+561 pcm=76578d0e s.regs=cf578b67 cpu.wram=1461a9fd cpu.hram=88961aae cpu.clocks=8b22e33d s.apu=691234b9 cpu.af=0040 cpu.bc=c160 cpu.de=c15c cpu.hl=c27c cpu.sp=cfe1 cpu.pc=06c3
+562 pcm=b62b26ed s.regs=0b7ef135 cpu.wram=bc6d3767 cpu.hram=705d14cc cpu.clocks=3a80532f s.apu=757f88b6
+563 pcm=b6c0faf5 s.regs=64c19d23 cpu.wram=b3e77bb5 cpu.clocks=ce58f77a s.apu=b49d35cd
+564 pcm=15805755 s.regs=f082782f cpu.wram=0b9b5695 cpu.clocks=df9c46fa s.apu=d43272c7
+565 pcm=90626cf0 s.regs=f87c780e cpu.wram=e21ffa25 cpu.clocks=766c911f s.apu=80997102
+566 pcm=b0c9e577 s.regs=ca7878c8 cpu.wram=2959cd10 cpu.hram=461ab4ba cpu.clocks=85173df0 s.apu=d2c09d24 cpu.af=4200 cpu.bc=001a cpu.de=c263 cpu.hl=c163 cpu.sp=cfdf cpu.pc=03e1
+567 pcm=88d65a36 s.regs=c1cf1552 cpu.wram=c0782c34 cpu.hram=e8e64c51 cpu.clocks=4b5cba8b s.apu=b2ee2f0b cpu.af=0000 cpu.bc=0005 cpu.de=c157 cpu.hl=c278 cpu.pc=03e0
+568 pcm=cd118f0a s.regs=1288b434 cpu.wram=af3f6b62 cpu.hram=cdaac79b cpu.clocks=f10f3c46 s.apu=c5c14ee0 cpu.af=1300 cpu.bc=0013 cpu.de=c269 cpu.hl=c169 cpu.pc=03de
+569 pcm=5dcc1e0f s.regs=193fd9ae cpu.wram=41cb2469 cpu.hram=94fffa4f cpu.clocks=0c26a9cd s.apu=c3c9e7a5
+570 pcm=2909a09d s.regs=7680b5b8 cpu.wram=7b14e25d cpu.hram=f302b5af cpu.clocks=782c3daa s.apu=c7727742
+571 pcm=9e9e178e s.regs=e2c350b4 cpu.wram=3ebea2d7 cpu.hram=ec32eb79 cpu.clocks=69e88c2a s.apu=006d6c77
+572 pcm=d7c817bb s.regs=ea3d5095 cpu.wram=a382c13a cpu.hram=c74da464 cpu.clocks=dc7d3934 s.apu=022a6cde
+573 pcm=9efc389b s.regs=d8395053 cpu.wram=fdad0eb6 cpu.clocks=db19ae00 s.apu=7fcaa91b
+574 pcm=c7a83f29 s.regs=d38e3dc9 cpu.wram=92c58688 cpu.clocks=ce12ded0 s.apu=b2d71f41
+575 pcm=f7c550dd s.regs=00c99caf cpu.wram=a3d2f9ce cpu.clocks=8bae08bb s.apu=6b2599ad
+576 pcm=933f5bcf s.regs=0b7ef135 cpu.wram=225fec31 cpu.clocks=b1a20860 s.apu=5211a8b4
+577 pcm=17b5b336 s.regs=64c19d23 cpu.wram=12600dbe cpu.hram=fd3ba78c cpu.clocks=e897cfc4 s.apu=6bd92dda
+578 pcm=0bfff623 s.regs=f3cb1594 cpu.wram=920957d4 cpu.clocks=9a0472bb s.apu=1ff044fc
+579 pcm=73da0319 s.regs=f87c780e cpu.wram=2a513684 cpu.clocks=62f98cb3 s.apu=b1e2ef8c
+580 pcm=3c21674f s.regs=ca7878c8 cpu.wram=fcc5fbfe cpu.clocks=9fa620a2 s.apu=ff7f0db9
+581 pcm=4445fb6c s.regs=0e51029a cpu.wram=1712df0d cpu.clocks=2e0490b0 s.apu=72bd9ba1
+582 pcm=d8721145 s.regs=1288b434 cpu.wram=e2f37942 cpu.clocks=cf118619 s.apu=ca29e3ff
+583 pcm=800ec7db s.regs=193fd9ae cpu.wram=1bcd90aa cpu.clocks=0f26bde7 s.apu=7a8b5c57
+584 pcm=ce7fcd25 s.regs=fd538ba1 cpu.wram=e5d83133 cpu.clocks=e90eae45 s.apu=1a0c84c7
+585 pcm=22b77d0c s.regs=e18a3d0f cpu.wram=7b87e9e5 cpu.clocks=fcc024bd s.apu=6080d140
+586 pcm=eefefd18 s.regs=ea3d5095 cpu.wram=94b9602b cpu.hram=572b7420 cpu.clocks=df7d2d1e s.apu=d78e6bde
+587 pcm=81d23339 s.regs=d8395053 cpu.wram=6b60a19c cpu.hram=35d4728b cpu.clocks=e507145f s.apu=49d5fbf2
+588 pcm=a6a4a26b s.regs=1c102a01 cpu.wram=4c3593e6 cpu.hram=6c814f5f cpu.clocks=ab4af4eb s.apu=80d0dbb3
+589 pcm=f9937966 s.regs=00c99caf cpu.wram=b0c31309 cpu.clocks=911f15e9 s.apu=9f7641f1
+590 pcm=91101c21 s.regs=0b7ef135 cpu.wram=71b2b931 cpu.clocks=8a68d9bc s.apu=34db2509
+591 pcm=4bd04a40 s.regs=ef12a33a cpu.wram=9fadf4c5 cpu.clocks=7cfd2c59 s.apu=ba0a0900
+592 pcm=e6673a69 s.regs=f3cb1594 cpu.wram=d68c68e5 cpu.clocks=b73b2178 s.apu=0e112be3
+593 pcm=4474ad85 s.regs=f87c780e cpu.wram=6385ffde cpu.clocks=31e8bf30 s.apu=c6bae107
+594 pcm=13a353a8 s.regs=05e66f00 cpu.wram=e3eca5b4 cpu.clocks=a49391b5 s.apu=1016e865
+595 pcm=776402ee s.regs=0e51029a cpu.wram=64ca6277 cpu.clocks=59ba043e s.apu=140d8b9e
+596 pcm=b241d729 s.regs=1288b434 cpu.wram=914f11e0 cpu.clocks=927c091f s.apu=981ab2a8
+597 pcm=3bd5d20d s.regs=f6e4e63b cpu.wram=7a983513 cpu.clocks=80139d1d s.apu=7f0bf235
+598 pcm=363b798c s.regs=fd538ba1 cpu.wram=8f79935c cpu.clocks=9eb03acb s.apu=7cbc94f8
+599 pcm=5f291459 s.regs=e18a3d0f cpu.wram=5804328c cpu.clocks=aa99674c s.apu=f85fa294

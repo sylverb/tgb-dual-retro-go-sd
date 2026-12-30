@@ -1,0 +1,77 @@
+# name	system	frames	rom (relative to $TGB_ROM_ROOT, default ~/roms)
+pokemon-red	gb	600	regression-gb/Pokemon - Red Version.gb
+pokemon-green	gb	600	regression-gb/Pocket Monsters - Midori.gb
+pokemon-blue	gb	600	regression-gb/Pokemon - Blue Version.gb
+pokemon-yellow	gb	600	regression-gb/Pokemon - Yellow Version - Special Pikachu Edition.gb
+tetris	gb	600	regression-gb/Tetris.gb
+super-mario-land	gb	600	regression-gb/Super Mario Land.gb
+super-mario-land-2	gb	600	regression-gb/Super Mario Land 2 - 6 Golden Coins.gb
+dr-mario	gb	600	regression-gb/Dr. Mario.gb
+wario-land	gb	600	regression-gb/Wario Land - Super Mario Land 3.gb
+kirbys-dream-land	gb	600	regression-gb/Kirby's Dream Land.gb
+donkey-kong-land	gb	600	regression-gb/Donkey Kong Land.gb
+links-awakening	gb	600	regression-gb/Legend of Zelda, The - Link's Awakening.gb
+f1-race	gb	600	regression-gb/F-1 Race.gb
+yoshi	gb	600	regression-gb/Yoshi.gb
+donkey-kong	gb	600	regression-gb/Donkey Kong.gb
+tamagotchi	gb	600	regression-gb/Tamagotchi.gb
+kirbys-dream-land-2	gb	600	regression-gb/Kirby's Dream Land 2.gb
+donkey-kong-land-2	gb	600	regression-gb/Donkey Kong Land 2.gb
+kirbys-pinball-land	gb	600	regression-gb/Kirby's Pinball Land.gb
+golf	gb	600	regression-gb/Golf.gb
+tennis	gb	600	regression-gb/Tennis.gb
+alleyway	gb	600	regression-gb/Alleyway.gb
+metroid-2	gb	600	regression-gb/Metroid II - Return of Samus.gb
+baseball	gb	600	regression-gb/Baseball.gb
+yugioh-duel-monsters	gb	600	regression-gb/Yu-Gi-Oh! Duel Monsters.gb
+yoshis-cookie	gb	600	regression-gb/Yoshi's Cookie.gb
+wario-land-2	gb	600	regression-gb/Wario Land II.gb
+game-de-hakken-tamagotchi-2	gb	600	regression-gb/Game de Hakken!! Tamagotchi 2.gb
+ducktales	gb	600	regression-gb/DuckTales.gb
+final-fantasy-legend	gb	600	regression-gb/Final Fantasy Legend, The.gb
+yakuman	gb	600	regression-gb/Yakuman.gb
+tetris-2	gb	600	regression-gb/Tetris 2.gb
+solar-striker	gb	600	regression-gb/SolarStriker.gb
+qix	gb	600	regression-gb/QIX.gb
+super-rc-pro-am	gb	600	regression-gb/Super R.C. Pro-Am.gb
+donkey-kong-land-3	gb	600	regression-gb/Donkey Kong Land III.gb
+bugs-bunny-crazy-castle	gb	600	regression-gb/Bugs Bunny Crazy Castle, The.gb
+bugs-bunny-crazy-castle-2	gb	600	regression-gb/Bugs Bunny Crazy Castle 2, The.gb
+mickeys-dangerous-chase	gb	600	regression-gb/Mickey's Dangerous Chase.gb
+little-mermaid	gb	600	regression-gb/Little Mermaid, The.gb
+mega-man-dr-wilys-revenge	gb	600	regression-gb/Mega Man - Dr. Wily's Revenge.gb
+mega-man-2	gb	600	regression-gb/Mega Man II.gb
+wave-race	gb	600	regression-gb/Wave Race.gb
+star-wars	gb	600	regression-gb/Star Wars.gb
+ducktales-2	gb	600	regression-gb/DuckTales 2.gb
+mortal-kombat	gb	600	regression-gb/Mortal Kombat.gb
+mickey-mouse-magic-wands	gb	600	regression-gb/Mickey Mouse - Magic Wands!.gb
+space-invaders	gb	600	regression-gb/Space Invaders.gb
+smurfs	gb	600	regression-gb/Smurfs, The.gb
+street-fighter-2	gb	600	regression-gb/Street Fighter II.gb
+game-and-watch-gallery	gb	600	regression-gb/Game & Watch Gallery.gb
+james-bond-007	gb	600	regression-gb/James Bond 007.gb
+pokemon-gold	gbc	600	regression-gbc/Pokemon - Gold Version.gbc
+pokemon-silver	gbc	600	regression-gbc/Pokemon - Silver Version.gbc
+pokemon-crystal	gbc	600	regression-gbc/Pokemon - Crystal Version.gbc
+pokemon-pinball	gbc	600	regression-gbc/Pokemon Pinball (Rumble Version).gbc
+super-mario-bros-deluxe	gbc	600	regression-gbc/Super Mario Bros. Deluxe.gbc
+oracle-of-seasons	gbc	600	regression-gbc/Legend of Zelda, The - Oracle of Seasons.gbc
+oracle-of-ages	gbc	600	regression-gbc/Legend of Zelda, The - Oracle of Ages.gbc
+pokemon-trading-card-game	gbc	600	regression-gbc/Pokemon Trading Card Game.gbc
+yugioh-duel-monsters-4-yuugi	gbc	600	regression-gbc/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck.gbc
+yugioh-duel-monsters-4-kaiba	gbc	600	regression-gbc/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck.gbc
+yugioh-duel-monsters-4-jounouchi	gbc	600	regression-gbc/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck.gbc
+yugioh-dark-duel-stories	gbc	600	regression-gbc/Yu-Gi-Oh! - Dark Duel Stories.gbc
+dragon-warrior-monsters	gbc	600	regression-gbc/Dragon Warrior Monsters.gbc
+links-awakening-dx	gbc	600	regression-gbc/Legend of Zelda, The - Link's Awakening DX.gbc
+wario-land-3	gbc	600	regression-gbc/Wario Land 3.gbc
+donkey-kong-country	gbc	600	regression-gbc/Donkey Kong Country.gbc
+dragon-warrior-monsters-2-cobi	gbc	600	regression-gbc/Dragon Warrior Monsters 2 - Cobi's Journey.gbc
+dragon-warrior-monsters-2-tara	gbc	600	regression-gbc/Dragon Warrior Monsters 2 - Tara's Adventure.gbc
+yugioh-duel-monsters-2-dark-duel-stories	gbc	600	regression-gbc/Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories.gbc
+kirby-tilt-n-tumble	gbc	600	regression-gbc/Kirby - Tilt 'n' Tumble.gbc
+game-and-watch-gallery-2	gbc	600	regression-gbc/Game & Watch Gallery 2.gbc
+game-and-watch-gallery-3	gbc	600	regression-gbc/Game & Watch Gallery 3.gbc
+tetris-dx	gbc	600	regression-gbc/Tetris DX.gbc
+mario-tennis	gbc	600	regression-gbc/Mario Tennis.gbc
